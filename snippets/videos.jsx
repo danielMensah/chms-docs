@@ -127,6 +127,17 @@ export const Video = ({ id, chapter, card = false }) => {
       youtubeId: "8v2KnD2fFRc",
     },
     {
+      key: "reports",
+      title: "Reports",
+      name: "The Reports video",
+      icon: "chart-column",
+      seconds: 209,
+      summary: "Build a report, filter and export it, update or merge members in bulk, then save it as a template and share it.",
+      about: "building a report, filtering and exporting it, updating or merging members in bulk, and saving and sharing report templates",
+      guides: [{ title: "Reports", href: "/guides/reports" }],
+      youtubeId: "i5XLXZDp7FY",
+    },
+    {
       key: "checkin",
       title: "Checking in at church",
       name: "Our check-in video",
