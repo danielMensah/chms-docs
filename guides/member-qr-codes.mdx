@@ -159,9 +159,26 @@ Org Owners and Org Admins can upload your church's logo on the **Organisation Se
 
 A card keeps the look it had when the member added it. If you upload, change or remove your logo, or change the colour, members who already have a card get the new look by adding it again from their email or **View my code** page. The new card replaces the old one.
 
+## Old codes after a merge or conversion
+
+People sometimes end up with more than one code: a visitor code from their welcome email, then a member code, or two member codes from two records. When records are joined, the old code keeps working, so nobody is turned away at the door with the code they have.
+
+| What happened | The old code | What it checks in |
+| --- | --- | --- |
+| A visitor became a member | The QR code in the visitor's welcome email | The new member |
+| A visitor was merged into a member | The QR code in the visitor's welcome email | The member |
+| Two member records were merged | The QR code in the removed record's emails | The record you kept |
+
+The old code works at the kiosk and with **Scan QR**, and checks the person in as the member, so the visit counts as member attendance. The member's own code keeps working too. As with any code, it checks someone in only at events in their own branch.
+
+A wallet card added from a removed member record doesn't carry over. Google Wallet replaces it with an expired card, and an iPhone may show it as no longer valid. Email the person their code from the record you kept, so they can add its card again. See [Email one member their code](#email-one-member-their-code).
+
+Records joined before old codes were kept work the same way.
+
 ## Related guides
 
 - [Managing members](/guides/managing-members)
+- [Duplicates and merging](/guides/duplicates-and-merging)
 - [Recording attendance](/guides/recording-attendance)
 - [Kiosk mode](/guides/kiosk-mode)
 - [Organisation settings](/guides/organisation-settings)

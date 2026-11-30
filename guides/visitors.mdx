@@ -1,6 +1,6 @@
 ---
 title: "Visitors"
-description: "Track first-time and returning visitors in Bethel ChMS, see their visit history, start follow-up, and convert them to members."
+description: "Track first-time and returning visitors in Bethel ChMS, see their visit history, start follow-up, convert them to members, and merge visitors who are already members."
 sidebarTitle: "Visitors"
 ---
 
@@ -13,7 +13,7 @@ Like members, each visitor belongs to one **branch** (one of your church's locat
 <Video id="people-menu" chapter="visitors" />
 
 <Info>
-**Who can do this:** Org Owner, Org Admin, Branch Admin and Editor can open **Visitors**, and add, edit and convert visitors. Org Owner, Org Admin and Branch Admin can delete visitors. Editors cannot delete visitors. Care Managers and Treasurers do not have access to **Visitors**. See [Roles and permissions](/guides/roles-and-permissions).
+**Who can do this:** Org Owner, Org Admin, Branch Admin and Editor can open **Visitors**, and add, edit and convert visitors. Org Owner, Org Admin and Branch Admin can delete visitors and merge a visitor into a member. Editors cannot delete or merge visitors. Care Managers and Treasurers do not have access to **Visitors**. See [Roles and permissions](/guides/roles-and-permissions).
 </Info>
 
 ## How visitors get into Bethel ChMS
@@ -32,6 +32,8 @@ In the sidebar, open **People** and click **Visitors**. On a phone or tablet, ta
 
 If you are an Org Owner or Org Admin, the list shows the branch chosen in the branch selector. Switch branch to see another branch's visitors. See [Find your way around](/getting-started/find-your-way-around).
 
+Org Owners, Org Admins and Branch Admins may also see a banner at the top, for example "3 visitors may already be members." See [Visitors who may already be members](#visitors-who-may-already-be-members).
+
 ### Visitor summary cards
 
 Four cards at the top of the page give you a quick picture:
@@ -39,9 +41,11 @@ Four cards at the top of the page give you a quick picture:
 | Card | What it shows |
 | --- | --- |
 | **Total Visitors** | How many visitors your branch has, and the change since last month |
-| **New This Month** | Visitors whose first visit was this month, compared with last month |
+| **New This Month** | Visitors whose first visit was this month, compared with last month. Visitors who have since become members still count here |
 | **Returning Visitors** | Visitors who have come more than once, and what share of all visitors that is |
 | **Ready to Convert** | Visitors with 2 or more visits. Click **Show them** to filter the list to these visitors. When there are none, the card reads "No visitors ready yet". |
+
+**New This Month** answers "who first visited this month?", so a visitor who joins as a member later in the month is still counted. **Total Visitors**, **Returning Visitors** and **Ready to Convert** describe your visitors now, so they only count people who are still visitors. The same rule applies on the dashboards. See [Dashboards](/guides/dashboards#how-visitors-are-counted).
 
 ### What the list shows
 
@@ -56,8 +60,9 @@ The visitor list holds up to 5,000 visitors from the branch, and search, filters
 - **Search:** type in **Search by name, email, or mobile…**.
 - **Quick chips:** under the search box, tap **All** or **Ready to convert**. Each chip shows a count.
 - **Filters:** click **Filters** to open one sheet with:
+  - **Show**: **Current visitors** (the default) or **Became members**. See [Visitors who became members](#visitors-who-became-members).
   - **Sort by**: **First Name**, **Last Name**, **Email**, **Nationality**, **First Visit Date**, **Last Visit Date**, **Visit Count**, **Created At**, or a visitor custom field. The list starts sorted by first visit date, newest first.
-  - **Visits**: **Any**, or **2+ visits (ready to convert)**.
+  - **Visits**: **Any**, or **2+ visits (ready to convert)**. Not shown for **Became members**.
   - **Tags**: one or more visitor tags. The list shows visitors with any of the chosen tags.
   - **Nationality**: **All nationalities**, or one nationality from your branch.
   - **Custom fields**: a filter for each visitor custom field.
@@ -103,14 +108,15 @@ Visitors don't have a page of their own. Tap a visitor in the list, or choose **
 
 The details show:
 
+- For Org Owners, Org Admins and Branch Admins, a notice when the visitor may already be a member. See [Visitors who may already be members](#visitors-who-may-already-be-members).
 - The visitor's name, their number of visits and, from 2 visits, "ready to convert".
 - Their Visitor care status, if your team is following them up. See [Follow up with visitors](#follow-up-with-visitors).
 - **Mobile**, **Nationality**, **Email**, **Gender**, **Visit Count**, **First Visit**, **Last Visit**, custom fields and **Tags**. Tap the mobile number to call, or the email address to write to them.
 - **Visit history**: their 20 most recent check-ins, with the event and date. A visitor who hasn't checked in yet shows "No check-ins recorded yet."
 
-At the bottom are the actions you can take: **Add to visitor care** (or **View care case**), **Edit**, **Convert to Member**, **Add a care case** and **Delete**. You only see the actions your role allows.
+At the bottom are the actions you can take: **Add to visitor care** (or **View care case**), **Edit**, **Convert to Member**, **Merge into a member…**, **Add a care case** and **Delete**. You only see the actions your role allows.
 
-On tablets and computers, each row's **⋯** menu has **View details**, **Call** (when the visitor has a mobile number), **Edit**, **Convert to Member**, **Add to visitor care** (or **View care case**) and **Delete**.
+On tablets and computers, each row's **⋯** menu has **View details**, **Call** (when the visitor has a mobile number), **Edit**, **Convert to Member**, **Merge into a member…**, **Add to visitor care** (or **View care case**) and **Delete**.
 
 ## Edit a visitor
 
@@ -138,7 +144,7 @@ To get a list of visitors with their care status, assignee and due date, use the
 
 ## Convert a visitor to a member
 
-When a visitor is ready to join your church, convert their visitor record into a member record. You don't need to type their details again.
+When a visitor is ready to join your church, convert their visitor record into a member record. You don't need to type their details again, and nothing they told you as a visitor is lost.
 
 **Who can do this:** Org Owner, Org Admin, Branch Admin, Editor
 
@@ -146,35 +152,121 @@ When a visitor is ready to join your church, convert their visitor record into a
   <Step title="Start the conversion">
     Open the visitor's details and click **Convert to Member**, or choose **Convert to Member** from the row's **⋯** menu.
   </Step>
-  <Step title="Check the details">
+  <Step title="Check their details">
     The panel is titled with the visitor's name, for example "Convert Grace Owusu to Member". **First Name**, **Last Name**, **Gender**, **Nationality**, **Email** and **Mobile Number** are filled in from the visitor record. Correct anything that has changed.
   </Step>
-  <Step title="Add member details if you have them">
-    Under **Additional member details (optional)**, you can add **Date of Birth** (which sets their age group automatically), **Address**, **Post Code** and **Tags**. Tags from the visitor record that also apply to members are carried over.
+  <Step title="Check the values from their visitor record">
+    If the visitor has custom field values, they appear in two sections. See [Custom field values in the convert panel](#custom-field-values-in-the-convert-panel).
+  </Step>
+  <Step title="Add what is still to collect">
+    Under **Still to collect** are **Date of Birth**, **Address** and **Post Code**. Visitors are never asked for these, so add them now if you know them. All three are optional. **Date of Birth** sets the age group automatically. If you leave any empty, the member's page reminds staff to ask. See [Managing members](/guides/managing-members#details-to-collect).
+  </Step>
+  <Step title="Check the tags">
+    Under **Tags**, tags from the visitor record that also apply to members are carried over. Add or remove tags if you need to.
   </Step>
   <Step title="Complete the conversion">
-    Click **Convert to Member**. You see "Visitor converted to member". The new member starts with the **Newcomer** status, and the visitor no longer appears in the visitor list.
+    Click **Convert to Member**. You see, for example, "Grace Owusu is now a member." If some values weren't copied, the message adds how many, for example "2 details stayed on the visitor record." The new member starts with the **Newcomer** status, and the visitor no longer appears in the visitor list.
   </Step>
 </Steps>
 
-<Frame>
-  <img src="/images/guides/visitors-convert-to-member.png" alt="The Convert Grace Owusu to Member panel with the visitor's name, gender, nationality, email and mobile filled in, and an empty Additional member details (optional) section with Date of Birth, Address, Post Code and Tags" width="480" />
-</Frame>
+{/* Screenshot needed: the Convert Grace Owusu to Member panel with the name, gender, nationality, email and mobile filled in, the From their visitor record section with one prefilled member field, the Staying on the visitor record section with one value, and the Still to collect section with its note above Date of Birth, Address and Post Code. Replaces /images/guides/visitors-convert-to-member.png, which shows the old panel. */}
 
 If the email address or mobile number already belongs to a member, the panel warns you, for example "A member with this email already exists: View member". Check that member's record first so you don't create a duplicate.
 
-Care Managers can't open **Visitors**, but they can convert a visitor from that visitor's Visitor care case. See [Care](/guides/care).
+Care Managers can't open **Visitors**, but they can convert a visitor from that visitor's Visitor care case, using the same panel. See [Care](/guides/care).
+
+### Custom field values in the convert panel
+
+What happens to each visitor custom field is set once for your organisation in [Organisation settings](/guides/organisation-settings#when-a-visitor-becomes-a-member). The panel shows the result for this visitor:
+
+- **From their visitor record** lists the values that will be copied to the member. Each one shows the member field's label, filled in with the visitor's value. You can change a value before you convert. The change only goes on the member record. The visitor record keeps what the visitor told you.
+- **Staying on the visitor record** lists the values that won't be copied, with their label and value. They stay on the visitor record, and the member's page shows them on the **Visitor record** card.
+
+When the visitor has no custom field values, neither section appears.
+
+Branch Admins and Editors see the values under **Staying on the visitor record** as they are, with the note "An admin can choose where these go in Custom fields settings."
+
+Org Owners and Org Admins can decide where a value goes without leaving the panel. Each value under **Staying on the visitor record** has **When this visitor becomes a member**:
+
+- **Copy to a member field** moves the value up to **From their visitor record**, filled in and ready to change. If more than one member field fits, choose the field in the list, then click **Copy to this field**.
+- **Create a matching member field** adds a member field with the same name and type, not required, and moves the value up.
+- **Stays on the visitor record** keeps the value where it is.
+
+Your choice is saved for the whole organisation straight away, so it applies to every visitor converted after this one, including by the **Visitor Conversion** automation rule. Anything you have already typed in the panel is kept.
+
+A value with "Not one of the options for" and a member field's name can't be copied. Its member field is a **Single Select** field without that option, so the value stays on the visitor record.
 
 ### What carries over to the new member
 
+- **Details:** first and last name, gender, nationality, email and mobile number, plus anything you add under **Still to collect**.
+- **Custom fields:** the values under **From their visitor record**, as they were when you clicked **Convert to Member**. The rest stay on the visitor record.
 - **Attendance:** the member's **Attendance History** tab includes the check-ins from before they became a member.
 - **Tags:** only tags that apply to members carry over. Visitor-only tags stay behind.
-- **Custom fields:** visitor custom field values are not copied to the member record.
 - **Care:** an open Visitor care case closes with the status **Became a member**. Any open pastoral care cases stay open and move to the new member. The member's **Care** tab shows their visitor follow-up under **Visitor care history**.
+- **QR code:** the QR code from the visitor's welcome email keeps working. It now checks in the member, at the kiosk and with **Scan QR**. The member also gets their own member code. See [Old codes after a merge or conversion](/guides/member-qr-codes#old-codes-after-a-merge-or-conversion).
+- **The visitor record:** it is kept and linked to the member, with every value the visitor gave you, copied or not. The member's **Details** tab shows it on the **Visitor record** card. See [Managing members](/guides/managing-members#the-visitor-record-card).
+
+A required member custom field never stops a conversion. If one is left empty, the member's page lists it under **Details to collect**.
 
 <Note>
-Bethel ChMS can also convert visitors automatically once they reach a number of visits, using the **Visitor Conversion** automation rule. See [Automation rules](/guides/automation-rules).
+Bethel ChMS can also convert visitors automatically once they reach a number of visits, using the **Visitor Conversion** automation rule. It carries over the same details, except for anything under **Still to collect**, and copies custom field values the same way. See [Automation rules](/guides/automation-rules).
 </Note>
+
+## Visitors who became members
+
+Converted visitors leave the visitor list, but you can still find them.
+
+1. On the visitor list, click **Filters**.
+2. Under **Show**, choose **Became members**. The sheet says "Visitors who became members. Their visitor records are read-only."
+3. Close the sheet. A **Became members** chip shows above the list. Click its cross to go back to current visitors.
+
+Each row shows a **Member** badge and the date they became a member, in place of their visits. You can still search, sort and use the **Tags**, **Nationality** and custom field filters. If nobody in the branch has been converted yet, the list reads "No visitors in this branch have become members yet."
+
+Tap a row to open the visitor record. It shows "Became a member on" and the date, how many visits they made as a visitor, and their details and visit history as they were. The record is read-only: there is no **Edit**, **Convert to Member**, **Delete** or care action, rows have no **⋯** menu, and **Export CSV** isn't available in this view. Click **View member** to open the member's page. If that member has since been merged or deleted, the record says "This member record is no longer available." instead.
+
+{/* Screenshot needed: the visitor list on Became members, with the Became members chip, rows showing a blue Member badge and the date each person became a member, and the read-only details of one record open with Became a member on in its subtitle and the View member link. Save as /images/guides/visitors-became-members.png */}
+
+## Visitors who may already be members
+
+Sometimes a person who is already a member registers as a visitor at check-in, for example with a different email address or mobile number, and then keeps checking in as the visitor. Their member record shows no attendance, and your church counts them as a visitor. Every night, Bethel ChMS compares each branch's visitors with its members and flags visitors with the same email address, the same mobile number, or the same or a very similar name as a member.
+
+**Who can do this:** Org Owner, Org Admin, Branch Admin. Editors don't see the banner, the notice or **Merge into a member…**.
+
+### The banner
+
+When the branch you are looking at has visitors who may be members, the top of the visitor list shows an amber banner, for example:
+
+> 3 visitors may already be members.
+> Review them to merge or mark as not the same person.
+
+Click **Review** to open **Possible Duplicates** at the **Visitors who may already be members** section. Close the banner with its X button. It comes back when you switch branch or reload the page.
+
+{/* Screenshot needed: the top of the visitor list with the amber banner "3 visitors may already be members." and "Review them to merge or mark as not the same person.", and the Review button. Save as /images/guides/visitors-may-be-members-banner.png */}
+
+### The notice on a visitor's details
+
+Open a visitor who may be a member, and an amber notice at the top of their details says who, for example "This visitor may already be a member: Kofi Owusu (same mobile, same name)." When they may be one of several members, it lists each member on its own line.
+
+Each member has two buttons:
+
+- **Merge into member** opens the merge for that member. See [Duplicates and merging](/guides/duplicates-and-merging#merge-a-visitor-into-a-member).
+- **Not the same person** asks for a reason, then removes that line. You see, for example, "Marked as not the same person as Kofi Owusu."
+
+{/* Screenshot needed: a visitor's details with the amber notice "This visitor may already be a member: Kofi Owusu (same mobile, same name)." at the top and its Merge into member and Not the same person buttons. Save as /images/guides/visitors-may-be-member-notice.png */}
+
+### Merge into a member…
+
+If you know a visitor is a member but Bethel ChMS hasn't flagged them, choose **Merge into a member…** in the visitor's details or in the row's **⋯** menu. It isn't offered for visitors who became members.
+
+The panel starts with **Choose the member**: "Find the member Grace Owusu already is. Only members of the same branch are listed." Search by name, email or mobile and pick the member. Then choose whose email, mobile and nationality to keep, review what moves, type MERGE and click **Merge**. You see, for example, "Grace Owusu is merged into Grace Owusu-Mensah."
+
+{/* Screenshot needed: the Merge into a member panel on the Choose the member step, with a name typed in the search and a list of members from the branch. Save as /images/guides/visitors-merge-choose-member.png */}
+
+<Warning>
+A merge can't be undone. The visitor's check-ins become the member's check-ins, and the visitor leaves the visitor list. For every step and everything a merge moves, see [Duplicates and merging](/guides/duplicates-and-merging#visitors-who-may-already-be-members).
+</Warning>
+
+A merged visitor isn't counted in **Total Visitors**, **New This Month**, **Returning Visitors**, **Ready to Convert** or any dashboard figure, and doesn't appear under **Became members**. The member's page keeps the visitor record on its **Visitor record** card. See [Managing members](/guides/managing-members#the-visitor-record-card).
 
 ## Export visitors
 
@@ -193,9 +285,12 @@ On most phones and tablets, the share sheet opens so you can save the file or se
 
 Deleting a visitor removes them from your lists, but the record is not removed straight away. Any open Visitor care or pastoral care cases for that visitor close with the status **No follow-up needed**.
 
+If the visitor is really someone who is already a member, merge them into the member instead of deleting them, so their check-ins are kept. See [Visitors who may already be members](#visitors-who-may-already-be-members).
+
 ## Related guides
 
 - [Managing members](/guides/managing-members)
+- [Duplicates and merging](/guides/duplicates-and-merging)
 - [Care](/guides/care)
 - [Recording attendance](/guides/recording-attendance)
 - [Kiosk mode](/guides/kiosk-mode)

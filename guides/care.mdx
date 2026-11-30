@@ -411,6 +411,7 @@ Cases also close by themselves:
 
 - When a visitor is converted to a member, from Care or from the Visitors page, their Visitor care case closes as **Became a member**. Any open pastoral cases move to the new member and stay open.
 - When a visitor who was never converted is deleted, their open Visitor care case and any open pastoral cases close as **No follow-up needed**.
+- When an admin merges a visitor into a member who was already on record, the visitor's care cases move to the member, and their open Visitor care case closes as **Already a member**. See [Duplicates and merging](/guides/duplicates-and-merging#visitors-who-may-already-be-members).
 
 ### The Visitor care list
 
@@ -448,11 +449,13 @@ When a case is closed, **Assigned to** and **Due** are locked.
 
 | Open | Closed |
 | --- | --- |
-| **Needs follow-up**, **Contacted**, **No response yet** | **Connected**, **No follow-up needed**, **Became a member** |
+| **Needs follow-up**, **Contacted**, **No response yet** | **Connected**, **No follow-up needed**, **Became a member**, **Already a member** |
 
 When you choose a closed status on a single case, Bethel ChMS asks you to confirm in **Close this case?**. Click **Close case**.
 
 You cannot choose **Became a member** yourself. It is set when the visitor is converted, and a case closed this way cannot be reopened. It shows a **Became a member** banner with a **View member profile** link.
+
+**Already a member** works the same way. It is set when an Org Owner, Org Admin or Branch Admin merges the visitor into a member who was already on record, because the visitor turned out to be that member. You cannot choose it yourself, the case cannot be reopened, and it shows an **Already a member** banner with a **View member profile** link. The case appears on the member's **Care** tab under **Visitor care history**.
 
 To reopen any other closed case, choose an open status. This only works while the person is still a visitor. After reopening, check **Due** and change it if needed.
 

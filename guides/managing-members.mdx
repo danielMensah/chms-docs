@@ -150,7 +150,7 @@ In the top bar, tablets and computers show **QR Code** and **Edit**. On phones, 
 
 | Tab | What it shows |
 | --- | --- |
-| **Details** | Every field on the record, including **Status**, **Created** and a **Custom Fields** section. Members who use Porter also have an **App access** card here. |
+| **Details** | Every field on the record, including **Status**, **Created** and a **Custom Fields** section. Members who started as visitors, or had a visitor record merged into them, also have a **Visitor record** card. Members who started as visitors may have a **Details to collect** notice. See [The Visitor record card](#the-visitor-record-card) and [Details to collect](#details-to-collect). Members who use Porter also have an **App access** card here. |
 | **Attendance History** | The member's attendance at each event, occurrence by occurrence, marked **Attended** or **Absent**. You can check the member in by hand or remove a check-in made in error. See [The Attendance History tab](#the-attendance-history-tab). |
 | **Ministry Assignments** | Each ministry and role, with when they joined and left. Current roles show an **Active** badge. |
 | **Household** | The member's household, whether they are the head, and the other people in it. Use **Assign to Household** or **Remove from Household** to change it. Care Managers can see this tab but can't change households. See [Households](/guides/households). |
@@ -159,6 +159,57 @@ In the top bar, tablets and computers show **QR Code** and **Edit**. On phones, 
 | **Change History** | A timeline of changes to the member's core details, such as name, date of birth, gender, contact details, address and status. See [Change history](/guides/change-history). |
 
 Removing someone from a household does not change their attendance history.
+
+### The Visitor record card
+
+When a member started as a visitor, the **Details** tab shows a **Visitor record** card under **Custom Fields**. It shows where they came from and everything they told you as a visitor, whether they were converted by staff or by the **Visitor Conversion** automation rule, and including members converted before this card existed. Anyone who can open the member's page can see it. The card is read-only.
+
+The card shows:
+
+- **First visit**: the date of their first visit and how many visits they made as a visitor.
+- **Became a member on** and the date they were converted.
+- How they were converted: "Converted by" and the name of the person who converted them ("Converted by staff" if the name isn't known), or, for example, "Converted automatically after 3 visits".
+- Each custom field value from their visitor record, with its label. Under each value, "Copied to" and a member field's name means the value is copied to that member field. "Not copied" means it is only on the visitor record. A value whose visitor field has since been removed still shows, under the field's last label.
+- Their nationality as a visitor, when the member record has no nationality ("Not on the member record") or a different one ("Not the same as the member record").
+
+If they gave no other details as a visitor, the card reads, for example, "No other details were recorded while Grace was a visitor."
+
+Click **See their visits** to open the **Attendance History** tab, where check-ins from before they became a member are marked **Recorded as a visitor**.
+
+The "Copied to" and "Not copied" marks follow your organisation's current choices in [Organisation settings](/guides/organisation-settings#when-a-visitor-becomes-a-member). For someone converted before a choice was made, a value marked "Copied to" may not be on their member record. Their member record is never changed for them. To add it, [edit the member](#edit-a-member).
+
+{/* Screenshot needed: a member's Details tab with the Visitor record card under Custom Fields, showing Before Grace became a member, the See their visits link, First visit with the number of visits, Became a member on, Converted by and a name, and two values, one marked Copied to and a member field and one marked Not copied. Save as /images/guides/members-visitor-record-card.png */}
+
+#### Visitor records merged into the member
+
+When an admin merges a visitor record into a member (see [Duplicates and merging](/guides/duplicates-and-merging#visitors-who-may-already-be-members)), the visitor record is kept and shows on this card. The card appears for a member with a merged visitor record even if they were never converted. Each merged record has its own block, under a line, below the converted record if there is one:
+
+- "Merged from a visitor record on" the date, and "by" the name of the admin who merged it.
+- **First visit** and how many check-ins moved to the member, for example "4 check-ins moved".
+- The visitor's nationality, when it differs from the member record or the member has none, and each custom field value from the visitor record, marked "Copied to" a member field or "Not copied", as for a converted record. If the record has no other details, the block reads "No other details were on this visitor record."
+- **Visitor tags left on this record**: the visitor-only tags, which don't move to members.
+
+The moved check-ins are now the member's own check-ins, so they show on the **Attendance History** tab like any other. A merge never adds a **Details to collect** notice.
+
+{/* Screenshot needed: the Visitor record card for a member with one merged visitor record, showing the block Merged from a visitor record on a date by a name, First visit with 4 check-ins moved, one value marked Copied to a member field and one marked Not copied, and a chip under Visitor tags left on this record. Save as /images/guides/members-visitor-record-merged.png */}
+
+### Details to collect
+
+Visitors are never asked for their date of birth, address or post code. So when a member started as a visitor, the top of the **Details** tab shows a **Details to collect** notice listing what is still empty:
+
+- **Date of birth**, **Address** and **Post code**.
+- Any required member custom field with no value.
+
+The notice reads, for example, "Grace joined as a visitor, so we never asked for these. Ask when you next speak." It appears for members converted by staff or automatically, including members converted before this notice existed.
+
+Org Owners, Org Admins, Branch Admins, Editors and Care Managers also see two buttons on it:
+
+- **Edit details** opens the **Edit member** panel so you can fill in what you've found out.
+- **Hide** removes the notice for this member, for everyone. It can't be shown again.
+
+The notice goes by itself once everything on it is filled in.
+
+{/* Screenshot needed: the top of a converted member's Details tab with the amber Details to collect notice listing Date of birth, Address and Post code, the sentence Grace joined as a visitor, so we never asked for these. Ask when you next speak., and the Edit details and Hide buttons. Save as /images/guides/members-details-to-collect.png */}
 
 ### The Attendance History tab
 
@@ -288,9 +339,9 @@ Deleting a member hides the record from your lists, but it is not removed straig
 
 ## Duplicate members
 
-If the same person has been added twice, an Org Owner, Org Admin or Branch Admin can merge the two records into one. Other roles don't see the banner, **Possible duplicates** or **Merge**.
+If the same person has been added twice, an Org Owner, Org Admin or Branch Admin can merge the two records into one. The same roles can merge a visitor record into a member, when someone who is already a member registered as a visitor. Other roles don't see the banner, **Possible duplicates** or **Merge**.
 
-- When Bethel ChMS finds likely duplicates in your branch, the member list shows a banner with the number of possible duplicates waiting for review and a **Review pairs** button.
+- When Bethel ChMS finds likely duplicates in your branch, the member list shows a banner and a **Review pairs** button. The banner counts both kinds of pair, for example "2 possible duplicate members in this branch.", "3 visitors in this branch may already be members." or "2 possible duplicate members and 3 visitors who may already be members in this branch." When only visitors are waiting, **Review pairs** opens the visitor section.
 - You can open the queue at any time from the **⋯** menu next to **Filters** by choosing **Possible duplicates**.
 - You can also select exactly two members in the list and click **Merge**.
 

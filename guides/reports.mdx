@@ -44,7 +44,7 @@ These reports open in the report builder, where you choose your own columns, fil
 | --- | --- |
 | **Member Directory** | Members with contact details, status, branch, date of birth, age group, tags and member custom fields. |
 | **Attendance Summary** | Attendance records for members and visitors across events and services, with the event, date, time, how each person checked in and their branch. The **Attendee** column shows whether each person is a member or a visitor. |
-| **Visitor Follow-up List** | Visitors with contact details, tags, visit counts and first and last visit dates. It can also show each visitor's follow-up status from Care. See [Visitor care columns](#visitor-care-columns). |
+| **Visitor Follow-up List** | Visitors with contact details, tags, visit counts and first and last visit dates. It can also show each visitor's follow-up status from Care, and include visitors who have become members. See [Visitor care columns](#visitor-care-columns) and [Visitors who became members](#visitors-who-became-members). |
 | **Event Performance** | Events with their dates, locations, total attendees and unique attendees. The totals count members and visitors. |
 | **Attendance Frequency** | Each member's attendance: how many times they attended, how many times they were absent, how many services in a row they've missed since they last came, their attendance rate and when they last attended. |
 | **Growth Analysis** | New members, members lost, net growth and total active members for each period, with a comparison to an earlier period. |
@@ -115,7 +115,7 @@ Below that are the filters for the report you are building. Each report has its 
 | --- | --- |
 | **Member Directory** | **Date Range**, **Lifecycle Status**, **Gender**, **Nationality**, **Branch**, **Age Group**, **Tags**, plus member custom fields |
 | **Attendance Summary** | **Date Range**, **Attendee**, **Lifecycle Status**, **Gender**, **Event**, **Branch**, **Age Group** |
-| **Visitor Follow-up List** | **Date Range**, **Gender**, **Nationality**, **Branch**, **Tags**, **Care status**, **Visit count**, plus visitor custom fields |
+| **Visitor Follow-up List** | **Date Range**, **Gender**, **Nationality**, **Branch**, **Tags**, **Care status**, **Visit count**, **Include visitors who became members**, plus visitor custom fields |
 | **Event Performance** | **Date Range**, **Attendee**, **Lifecycle Status**, **Gender**, **Event**, **Branch**, **Age Group** |
 | **Attendance Frequency** | **Date Range**, **Lifecycle Status**, **Gender**, **Event**, **Branch**, **Member Name**, **Event Scope**, **Age Group**, **Attended**, **Absent**, **Absent in a row** |
 | **Growth Analysis** | **Date Range**, **Branch** |
@@ -199,7 +199,7 @@ In **Columns**, you can add:
 | **Care opened** | The date the case was opened. |
 | **Due date** | The date the follow-up is due. |
 
-In **Filters**, the **Care status** filter lets you pick one or more of **Needs follow-up**, **Contacted**, **No response yet**, **Connected**, **No follow-up needed**, **Became a member** and **No case**. For example, pick **No case** to find visitors nobody has started following up yet.
+In **Filters**, the **Care status** filter lets you pick one or more of **Needs follow-up**, **Contacted**, **No response yet**, **Connected**, **No follow-up needed**, **Became a member**, **Already a member** and **No case**. For example, pick **No case** to find visitors nobody has started following up yet.
 
 Good to know:
 
@@ -207,6 +207,24 @@ Good to know:
 - Pastoral care and confidential cases never appear in reports.
 - If your plan doesn't include Care, these columns stay blank, and filtering by **Care status** shows no visitors.
 - The columns are included in your CSV and PDF when you select them.
+
+## Visitors who became members
+
+When a visitor becomes a member, Bethel ChMS keeps their visitor record. By default, the **Visitor Follow-up List** shows current visitors only. To see everyone who visited, including the people who are members now, for example for a past month:
+
+1. In **Filters**, set **Include visitors who became members** to **Yes**. It reads **No** until you change it, and **Clear** turns it off again.
+2. In **Columns**, add **Status** and **Became a member on**, so you can tell the two apart.
+
+| Column | What it shows |
+| --- | --- |
+| **Status** | **Visitor** for someone who is still a visitor, or **Member** for someone who has become a member. |
+| **Became a member on** | The date the visitor became a member, in your organisation's time zone. Empty for current visitors. |
+
+While the filter is on, a chip reads "Include visitors who became members: Yes". Both columns are included in your CSV and PDF when you select them. Visitors who were deleted, rather than converted, never appear in this report.
+
+{/* Screenshot needed: the Visitor Follow-up List builder with Include visitors who became members set to Yes as a filter chip, and the preview showing the Status column with Visitor and Member rows and the Became a member on column with a date on the Member rows. Save as /images/guides/reports-visitor-followup-became-members.png */}
+
+Saved templates made before this filter existed run as before, with the filter off.
 
 ## Update or merge members from the Member Directory
 

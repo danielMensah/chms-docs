@@ -44,8 +44,10 @@ All three rules start switched off in a new organisation. Your thresholds may di
 - **Active to Inactive** runs once a day, overnight (at 02:00 UTC).
 
 <Note>
-If a visitor reaches the threshold but a member in the same branch already has their email address or mobile number, Bethel ChMS still checks the visitor in but doesn't convert them, so you don't end up with two records for the same person. Open both records to check whether the visitor and the member are the same person.
+If a visitor reaches the threshold but a member in the same branch already has their email address or mobile number, Bethel ChMS still checks the visitor in but doesn't convert them, so you don't end up with two records for the same person. The visitor and the member are listed in **Possible Duplicates** under **Visitors who may already be members**, where an Org Owner, Org Admin or Branch Admin can merge them or mark them as not the same person. See [Duplicates and merging](/guides/duplicates-and-merging#visitors-who-may-already-be-members).
 </Note>
+
+When **Visitor Conversion** converts a visitor, the new member gets their first and last name, gender, nationality, email address, mobile number and the tags that apply to members. Custom field values are copied by the choices your organisation has made for each visitor field. Values with no choice stay on the visitor record, and a missing value never stops a conversion. See [When a visitor becomes a member](/guides/organisation-settings#when-a-visitor-becomes-a-member). The visitor record is kept, and the member's page shows it on the **Visitor record** card, marked "Converted automatically after" and the number of visits. See [Managing members](/guides/managing-members#the-visitor-record-card).
 
 Bethel ChMS also checks your repeating events every Monday morning (at 03:00 UTC). When a repeating event that hasn't reached its **Recurrence End Date** is within four weeks of its last scheduled date, Bethel ChMS adds more dates, up to 52 ahead, so the event doesn't run out. This isn't a rule you can switch off. Each top-up shows in the execution history as **Occurrence Generation** and is counted under **Occurrences Extended**. See [Managing events](/guides/managing-events).
 
@@ -132,6 +134,10 @@ The **Execution History** tab shows a log of everything automation has done for 
 At the top, summary cards show how many **Visitors Converted**, **Members Promoted**, **Marked Inactive** and **Occurrences Extended** there have been. The counts follow the branch and date filters you choose below.
 
 The log lists each action with **Executed At**, **Rule Type**, **Entity** (what the action was about, such as a person or an event), **Branch** and **Details**. It shows 20 entries a page. Use **Previous** and **Next** to move between pages.
+
+For a **Visitor Conversion** entry, **Details** includes **values copied** (custom field values copied to the new member) and **values left** (values that stayed on the visitor record).
+
+When **Visitor Conversion** skipped a visitor because a member has the same contact details, **Details** reads "A member has the same email or mobile. Review it in Possible duplicates." Click **Possible duplicates** to open the visitor section of **Possible Duplicates** for that branch.
 
 ### Filter the log
 

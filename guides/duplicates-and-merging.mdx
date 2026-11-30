@@ -1,6 +1,6 @@
 ---
 title: "Duplicates and merging"
-description: "Review possible duplicate members in Bethel ChMS, dismiss pairs that are different people, and merge two records for the same person."
+description: "Review possible duplicate members and visitors who may already be members in Bethel ChMS, dismiss pairs that are different people, and merge records for the same person."
 sidebarTitle: "Duplicates and merging"
 ---
 
@@ -10,10 +10,12 @@ Sometimes the same person ends up in Bethel ChMS twice, for example when they ar
 
 When two records belong to the same person, you **merge** them. You choose the record to keep, bring across any details you want from the other one, and Bethel ChMS moves everything else onto the record you keep.
 
+Bethel ChMS also looks for **visitors who may already be members**: someone who is a member but registered again as a visitor at check-in, for example with a different email address, and has been checking in as the visitor since. You can merge that visitor record into the member, so their check-ins count as member attendance. See [Visitors who may already be members](#visitors-who-may-already-be-members).
+
 <Video id="people-menu" chapter="duplicates" />
 
 <Info>
-**Who can do this:** Org Owner, Org Admin and Branch Admin can dismiss pairs, run **Re-scan now** and merge members. Branch Admins can only merge members in their own branch. See [Roles and permissions](/guides/roles-and-permissions).
+**Who can do this:** Org Owner, Org Admin and Branch Admin can dismiss pairs, run **Re-scan now**, merge members and merge a visitor into a member. Branch Admins can only do this in their own branch. Other roles don't see the banners, **Possible Duplicates** or the merge buttons. See [Roles and permissions](/guides/roles-and-permissions).
 </Info>
 
 <Warning>
@@ -22,26 +24,27 @@ A merge is permanent. It can't be undone, so check both records carefully before
 
 ## How Bethel ChMS finds possible duplicates
 
-Once a day, Bethel ChMS checks each branch for members who might be the same person. It looks for similar names, and gives extra weight when the dates of birth match or are close. New pairs appear in the queue on their own, so you don't need to do anything to start a check.
+Once a day, Bethel ChMS checks each branch for members who might be the same person. It looks for similar names, and gives extra weight when the dates of birth match or are close. In the same check, it compares the branch's visitors with its members. See [How visitor and member pairs are found](#how-visitor-and-member-pairs-are-found). New pairs appear in the queue on their own, so you don't need to do anything to start a check.
 
 Possible duplicates are found within one branch. Two records can only be merged when they are in the same branch.
 
-If you have just added or imported members and don't want to wait, click **Re-scan now** on the **Possible Duplicates** page to check the branch straight away.
+If you have just added or imported members and don't want to wait, click **Re-scan now** on the **Possible Duplicates** page to check the branch straight away. It checks for both kinds of pair and tells you how many are waiting, for example "Re-scan complete — 2 member pairs and 3 visitor pairs pending."
 
 ## Open Possible Duplicates
 
 You can reach the queue from the member list in two ways:
 
-- When your branch has pairs waiting, the member list shows a banner with the number of possible duplicates waiting for review. Click **Review pairs**. You can close the banner with its X button. It comes back when you switch branch or reload the page.
+- When your branch has pairs waiting, the member list shows a banner, for example "2 possible duplicate members in this branch.", "3 visitors in this branch may already be members." or, when there are both, "2 possible duplicate members and 3 visitors who may already be members in this branch." Click **Review pairs**. When only visitors are waiting, it opens the visitor section, and the banner's second line reads "Review them to merge or mark as not the same person." You can close the banner with its X button. It comes back when you switch branch or reload the page.
+- On the visitor list, a banner such as "3 visitors may already be members." has a **Review** button that opens the visitor section. See [Visitors](/guides/visitors#visitors-who-may-already-be-members).
 - Open the **⋯** menu next to **Filters** and choose **Possible duplicates**. This is always there, even when there is no banner.
 
 The page is titled **Possible Duplicates**, with **Back to Members** to return to the list. If you are an Org Owner or Org Admin, it shows the branch chosen in the branch selector. Switch branch to review another branch's pairs.
 
-The line at the top shows how many pairs are waiting, for example "3 of 3 pairs pending review." When there is nothing to review, the page reads "No possible duplicates right now."
+The page has two sections: **Members who may be the same person** and **Visitors who may already be members**. The line at the top shows how many pairs are waiting in all, for example "4 pairs pending review." Each section has its own line, for example "3 of 3 pairs pending review.", or says it is empty, for example "No visitors who may already be members right now." When both sections are empty, the page reads "No possible duplicates right now."
 
-## Review a pair
+## Review a pair of members
 
-Each pair is shown as a card with both names, for example "Kofi Adjei and Kofi Adjey".
+In **Members who may be the same person**, each pair is shown as a card with both names, for example "Kofi Adjei and Kofi Adjey".
 
 - **Matched on** lists why Bethel ChMS paired them, for example **DOB exact** (the same date of birth), **DOB ±3d** (dates of birth 3 days apart) or **name ~92%** (how similar the names are).
 - **Record A** and **Record B** show each person's **Email**, **Mobile** and **DOB**, with the matching values highlighted. A **Has app sign-in** badge means that person can sign in to Bethel ChMS, for example to use [Porter](/guides/porter), the app for service teams.
@@ -116,8 +119,9 @@ When you merge, the record you didn't keep is removed and its history moves onto
 | **Tags** | Tags from both records are kept. |
 | **Care** | Care cases move to the kept record. If both people had an open case of the same type, the two become one open case with the notes from both. |
 | **Porter** | Porter check-ins, equipment loans and fault reports move to the kept record. Where both people checked in to the same occurrence of an event through Porter, the removed record's check-in for that occurrence is deleted. Pending Porter invitations for the removed record are cancelled. The kept record keeps its own Porter access level, or takes the other record's if it has none. |
-| **QR code** | The removed record's personal QR code stops working. Use the kept record's code from now on. |
+| **QR code** | Both codes work. The QR code in the removed record's emails now checks in the kept record at the kiosk and with **Scan QR**, and so does the kept record's own code. A wallet card added from the removed record doesn't carry over, so the person adds the kept record's card instead. See [Old codes after a merge or conversion](/guides/member-qr-codes#old-codes-after-a-merge-or-conversion). |
 | **Sign-in** | The kept record keeps its sign-in. The removed record's sign-in is deleted. |
+| **Merged visitor records** | Any visitor records merged into the removed record move to the kept record, and show on its **Visitor record** card. |
 
 <Warning>
 If one record shows **Has app sign-in**, keep that record. The sign-in on the record you don't keep is deleted when you merge, and the person would lose access to anything they sign in to, such as Porter. Check the record cards in the first step before you choose.
@@ -136,9 +140,102 @@ Bethel ChMS stops a merge in these cases. The message appears inside the **Merge
 - **The record being removed is someone's staff login.** A record linked to a Bethel ChMS user account can't be merged away. Choose that record as the one to keep instead.
 - **Both records have an app sign-in.** Only one sign-in can be kept, so the merge can't go ahead. Contact support at hello@bethelware.app for help.
 
+## Visitors who may already be members
+
+Some people who are already members register again as a visitor when they check in, for example because they typed a different email address. They then check in as the visitor every week, so their member record shows no attendance and your church counts a member as a visitor. Bethel ChMS looks for these people so you can merge the visitor record into the member.
+
+### How visitor and member pairs are found
+
+Every night, Bethel ChMS compares each branch's current visitors with the members of the same branch:
+
+- A **Strong match** has the same email address (ignoring capital letters and spaces at either end) or the same mobile number (ignoring spaces, dashes, brackets and dots).
+- A **Possible match** has the same first and last name, in either order, or a first name and a last name that both look alike (for example Jon and John Smith, or Sara and Sarah Jones). Family members who share a surname but have different first names, like John and Jane Smith, are not flagged. Short nicknames such as Mike for Michael are only caught when the email or mobile number matches.
+
+Visitors and members are only paired within one branch. Visitors who have become members, been merged or been deleted, and deleted members, are never paired. A visitor can be paired with more than one member.
+
+### Review a visitor and member pair
+
+In **Visitors who may already be members**, each pair is a card with both names, for example "Grace Owusu and Grace Owusu-Mensah".
+
+- **Strong match** or **Possible match** says how sure Bethel ChMS is.
+- **Matched on** lists why, for example **Same email**, **Same mobile**, **Same name** or **Similar name 82%**.
+- **Visitor** shows the visitor's **Email**, **Mobile**, **Nationality**, **First visit** and **Visits**. **Member** shows the member's **Email**, **Mobile**, **Nationality**, **Status** and **Last attended**. Matching values are highlighted.
+
+Each card has two buttons: **Not the same person** and **Merge into member**.
+
+{/* Screenshot needed: the Possible Duplicates page with the Visitors who may already be members section, one card for Grace Owusu and Grace Owusu-Mensah with a Strong match label and a Same mobile chip, the Visitor and Member columns with the matching mobile highlighted, and the Not the same person and Merge into member buttons. Save as /images/guides/duplicates-visitor-member-pair.png */}
+
+### Dismiss a pair that isn't the same person
+
+<Steps>
+  <Step title="Click Not the same person">
+    On the pair's card, or in the notice on the visitor's details, click **Not the same person**.
+  </Step>
+  <Step title="Give a reason">
+    In **Mark as not the same person**, enter a **Reason**, for example "Different people with the same name". A reason is required, so other admins can see why the records were kept apart.
+  </Step>
+  <Step title="Confirm">
+    Click **Confirm**. You see "Marked as not the same person", and the pair leaves the queue.
+  </Step>
+</Steps>
+
+A dismissed pair stays dismissed. It only comes back if someone later changes the name, email address or mobile number on either record.
+
+### Merge a visitor into a member
+
+You can start from three places:
+
+- **Possible Duplicates:** click **Merge into member** on a pair's card.
+- **The visitor's details:** click **Merge into member** in the notice that says "This visitor may already be a member". See [Visitors](/guides/visitors#visitors-who-may-already-be-members).
+- **A visitor nobody paired:** choose **Merge into a member…** in the visitor's details or the row's **⋯** menu. The panel starts with an extra step, **Choose the member**, where you search the branch's members by name, email or mobile and pick one. Only members of the visitor's branch are listed.
+
+The **Merge into a member** panel then takes you through **Choose what to keep** and **Review and confirm**.
+
+<Steps>
+  <Step title="Choose whose details to keep">
+    The visitor and the member are shown side by side. Under **Email, mobile and nationality**, each field where the two differ, and the visitor has a value, has **Keep member's** and **Use visitor's**. **Keep member's** is chosen to start with. If the member has an app sign-in, their email address shows **Keeping** and can't be replaced.
+  </Step>
+  <Step title="Check the values from their visitor record">
+    **From their visitor record** lists the visitor's custom field values that your organisation copies to member fields, but only for member fields that are empty. You can change a value, or clear it to leave that field empty. A value never replaces something already on the member record. See [Organisation settings](/guides/organisation-settings#when-a-visitor-becomes-a-member).
+  </Step>
+  <Step title="Review the merge">
+    Click **Review merge**. The review says, for example, "Grace Owusu's visitor record will be merged into Grace Owusu-Mensah." It lists how many check-ins move to the member, how many are dropped because the member already checked in to that service, which tags move and which visitor-only tags stay, how many care cases move (and any that close because the member already has an open case of that type) and how many details fill empty fields. **Taken from the visitor record** lists each field where you chose **Use visitor's**.
+  </Step>
+  <Step title="Confirm the merge">
+    Read the **This can't be undone** box. Type MERGE under **Type MERGE to confirm**, then click **Merge**. You see, for example, "Grace Owusu is merged into Grace Owusu-Mensah."
+  </Step>
+</Steps>
+
+{/* Screenshot needed: the Merge into a member panel on Review and confirm, listing 4 check-ins that move, 1 dropped because the member already checked in to that service, a tag that moves, the This can't be undone box and MERGE typed in the confirm box. Save as /images/guides/duplicates-merge-visitor-review.png */}
+
+### What a visitor merge changes
+
+| What | What happens |
+| --- | --- |
+| **Check-ins** | The visitor's check-ins become the member's check-ins, and count as member attendance everywhere. Where the member was already checked in to the same occurrence of an event, the visitor's check-in for it is dropped. |
+| **Tags** | Tags that apply to members, or to both members and visitors, are added to the member. Visitor-only tags stay on the visitor record. |
+| **Care** | The visitor's care cases move to the member. An open Visitor care case closes with the status **Already a member**. If the member already has an open case of the same type, the visitor's open case moves closed as **Not needed** and the member's own case carries on. See [Care](/guides/care). |
+| **Email, mobile and nationality** | The member's stay, unless you chose **Use visitor's**. |
+| **Custom fields** | Copied values fill only member fields that are empty. |
+| **Everything else** | The member's name, gender, date of birth, address, post code, status, household and sign-in don't change. |
+| **QR code** | The QR code from the visitor's welcome email keeps working. It now checks in the member, at the kiosk and with **Scan QR**, and the member's own code works too. |
+| **The visitor record** | It leaves the visitor list and isn't counted in any visitor figure. It is kept, with everything the visitor told you, and shown on the member's **Visitor record** card. See [Managing members](/guides/managing-members#the-visitor-record-card). |
+
+Bethel ChMS keeps a permanent record of each merge: who did it, when, and how many check-ins, tags and care cases moved. A merge can't be undone.
+
+### When a visitor merge can't go ahead
+
+The message appears inside the panel, and nothing is changed.
+
+- **Another member has that email or mobile.** You chose the visitor's email address or mobile number, but another member in the branch already has it: "Another member in this branch already has that email." Choose **Keep member's** for that field.
+- **They are in different branches:** "The visitor and the member must be in the same branch."
+- **The visitor has changed since you opened the panel:** "This visitor has already been converted, merged or deleted. Refresh the page."
+- **The member has been deleted:** "This member has been deleted. Refresh the page."
+
 ## Related guides
 
 - [Managing members](/guides/managing-members)
+- [Visitors](/guides/visitors)
 - [Importing members](/guides/importing-members)
 - [Households](/guides/households)
 - [Care](/guides/care)

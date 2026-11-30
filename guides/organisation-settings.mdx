@@ -89,6 +89,7 @@ The **Custom Fields** card has two tabs, **Member Fields** and **Visitor Fields*
 
 - The number of active fields, for example **4 active fields**.
 - The list of fields. Each row shows the field's label, its type and a **Required** badge if it's required. On a tablet or computer, the field key also appears under the label.
+- On **Visitor Fields**, each row also says what happens to the field's value when a visitor becomes a member: **Copies to** and the member field's label, **Stays on the visitor record** or **Not decided**. See [When a visitor becomes a member](#when-a-visitor-becomes-a-member).
 - **N of 10 fields used** and the **Add Field** button.
 
 If you haven't added any fields yet, the tab reads **No custom fields defined yet.**
@@ -143,6 +144,59 @@ Click the **⋯** menu on a field and choose **Edit**. In **Edit Custom Field** 
 
 The **Field Key**, **Field Type** and **Entity Type** (member or visitor) are shown for reference but can't be changed after the field is created. If you need a different type, remove the field and add a new one. Click **Save Changes** when you're done.
 
+For a visitor field, **Edit Custom Field** also has **When this visitor becomes a member**. See the next section.
+
+### When a visitor becomes a member
+
+Each visitor field has one choice for what happens to its value when a visitor becomes a member, whether staff convert them or the **Visitor Conversion** automation rule does. The choice applies to your whole organisation.
+
+| Choice | What happens to the value |
+| --- | --- |
+| **Stays on the visitor record** | It isn't copied. It stays on the visitor record, which is kept and shown on the member's page. |
+| **Copy to a member field** | It's copied to the member field you pick. |
+| **Create a matching member field** | Bethel ChMS adds a member field with the same name, type and options, not required, and copies the value to it. |
+| **Not decided** | Every visitor field starts here. It works the same as **Stays on the visitor record** until someone chooses. |
+
+To choose:
+
+<Steps>
+  <Step title="Open the visitor field">
+    On the **Custom Fields** card, open **Visitor Fields**. Click the **⋯** menu on the field and choose **Edit**.
+  </Step>
+  <Step title="Make the choice">
+    Under **When this visitor becomes a member**, choose **Stays on the visitor record**, **Copy to a member field** or **Create a matching member field**. For **Copy to a member field**, check the member field in the list below it. The first field that fits is picked to begin with.
+  </Step>
+  <Step title="Save">
+    Click **Save Changes**. The row now says, for example, "Copies to Baptism date".
+  </Step>
+</Steps>
+
+{/* Screenshot needed: the Edit Custom Field panel for a visitor field, with Required field off and, below it, When this visitor becomes a member showing the three options, Copy to a member field picked and a member field chosen in the list. Save as /images/guides/organisation-settings-visitor-field-conversion.png */}
+
+Which member fields you can copy to:
+
+- Only active member fields that no other visitor field already copies to.
+- A field of the same type, or any **Text** field. Copied into a text field, a number keeps its digits, a date is written as year-month-day (for example 2026-03-08), a yes/no becomes "Yes" or "No" and a single select becomes the option's text.
+- For a **Single Select** field copied to another **Single Select** field, a value is only copied when it matches one of the member field's options exactly. Otherwise it stays on the visitor record. Bethel ChMS doesn't add options for you.
+
+If no member field fits, **Copy to a member field** says "No member field can take this field. Add a text field or one of the same type." If you already have 10 member fields, **Create a matching member field** says "You already have 10 member fields. Remove one, or copy to an existing field."
+
+Empty values are never copied. Nothing a visitor told you is lost either way: values that aren't copied stay on the visitor record, and the member's page shows them on the **Visitor record** card. See [Managing members](/guides/managing-members#the-visitor-record-card).
+
+#### Review visitor fields that have no choice yet
+
+When one or more visitor fields are **Not decided**, Org Owners and Org Admins see a notice on **Visitor Fields**, for example "2 visitor fields have no choice yet. Their values stay on the visitor record when a visitor becomes a member."
+
+1. Click **Review**. The **Review visitor fields** panel lists every field that has no choice yet, with its type.
+2. Bethel ChMS suggests a choice for each one. When a member field has the same label and a type that fits, and no other visitor field copies to it, the suggestion is to copy to that field. Otherwise it's **Stays on the visitor record**. Change any suggestion you don't want.
+3. Click **Save**. Nothing is saved until you do. You see "Choices saved" ("Choice saved" for one field), and the notice goes.
+
+{/* Screenshot needed: the Visitor Fields tab with the amber "2 visitor fields have no choice yet" notice and its Review button, each row showing Copies to, Stays on the visitor record or Not decided under the label. Save as /images/guides/organisation-settings-visitor-fields-undecided.png */}
+
+{/* Screenshot needed: the Review visitor fields panel with two fields, one suggested to copy to a member field with the same label and one set to Stays on the visitor record, and the Save button. Save as /images/guides/organisation-settings-review-visitor-fields.png */}
+
+Org Owners and Org Admins can also make a choice while converting a visitor. See [Convert a visitor to a member](/guides/visitors#convert-a-visitor-to-a-member).
+
 ### Change the order of fields
 
 The order of the list is the order fields appear in forms. You can change it in any of these ways:
@@ -163,6 +217,8 @@ Changes save as you go. **Reorder** appears once a tab has two or more fields.
     Read the confirmation and click **Remove Field**.
   </Step>
 </Steps>
+
+If visitor fields copy to a member field you remove, the confirmation says so, for example "1 visitor field copies to this field. It will go back to Not decided." Those visitor fields go back to **Not decided**.
 
 When you remove a field:
 

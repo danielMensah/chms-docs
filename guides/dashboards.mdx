@@ -144,10 +144,39 @@ Check-in figures on this dashboard count members and visitors, the same way as t
 | --- | --- |
 | **Network Attendance** | The total check-ins for the period and its percentage change, plus a chart of weekly check-ins across all branches for the last 12 weeks. |
 | **Network Growth** | The number of active members at the end of each month, for the last 12 months. |
-| **Branch Performance** | A row for each branch with its **Active Members**, **Weekly Avg Attendance**, **30-Day Growth (%)**, **Conversion Rate (%)** and **Ministry Participation (%)**. Click **Gender M/F %** to add a column showing each branch's gender split. Click a branch to open its Dashboard. |
-| **Branch Health Leaderboard** | Branches ranked by a combined score: attendance counts for 40%, growth 30%, conversion 20% and events 10%. The top branch is highlighted. Click a branch to see how it scores on each part. |
+| **Branch Performance** | A row for each branch with its **Active Members**, **Weekly Avg Attendance**, **30-Day Growth (%)**, **Conversion Rate (%)** and **Ministry Participation (%)**. Point to (or tab to) the **Conversion Rate (%)** heading to see what it measures. See [Conversion rate](#conversion-rate). Click **Gender M/F %** to add a column showing each branch's gender split. Click a branch to open its Dashboard. |
+| **Branch Health Leaderboard** | Branches ranked by a combined score: attendance counts for 40%, growth 30%, conversion 20% and events 10%. Conversion uses the same measure as **Conversion Rate (%)**. The top branch is highlighted. Click a branch to see how it scores on each part. |
 | Demographics card | Use the switch to choose **Gender**, **Age group** or **Nationality**. The card's title changes to match: **Network Gender Demographics**, **Network Age Group Demographics** or **Nationality Distribution**. For gender and age group, choose **Network overview** for the whole network or **By branch** to compare branches. Nationality shows the four most common nationalities; the full breakdown is in Reports. |
 | **Attendance Trends** | Weekly check-ins for each branch as lines on a chart, starting with the five branches that had the most check-ins in the period, plus a dashed **Network Average** line. Click a branch to show or hide its line. A table underneath lists the weekly figures. |
+
+## How visitors are counted
+
+When a visitor becomes a member, Bethel ChMS keeps their visitor record. Visitor figures follow one rule:
+
+- **A count for a period** uses what was true in that period. A visitor whose first visit was in the period is counted as a new visitor for it, even if they have become a member since.
+- **A count of "now"** uses how things are today, so it only counts people who are still visitors.
+
+| Figure | Kind | Who it counts |
+| --- | --- | --- |
+| **New This Month** on the Visitors page | Period | Everyone whose first visit was this month, including visitors who have since become members |
+| **Conversion Rate (%)** and the conversion part of branch health | Period | See [Conversion rate](#conversion-rate) |
+| **Total Visitors**, **Returning Visitors** and **Ready to Convert** on the Visitors page | Now | Current visitors only |
+| New members | Period | Members added in the period, as before |
+| Check-ins | Period | Each check-in once, as it was recorded. A check-in from before someone became a member stays a visitor check-in |
+
+For example, someone who first visits on 3 March and becomes a member on 24 March is counted as a new visitor in March and as a new member in March. Both are right, because they answer different questions. From 24 March they are no longer in **Total Visitors**.
+
+A visitor who was deleted, rather than converted, isn't counted anywhere. Nor is a visitor record merged into a member who was already on record: its check-ins now count as that member's attendance. See [Duplicates and merging](/guides/duplicates-and-merging#visitors-who-may-already-be-members).
+
+### Conversion rate
+
+**Conversion Rate (%)** is: "Of the people who first visited in this period, the share who are members now."
+
+For example, if 10 people first visited a branch in the period and 5 of them have become members, the conversion rate is 50%. It is never more than 100%, and it is 0% when nobody first visited in the period. A visitor who first came before the period and became a member during it doesn't change the rate.
+
+<Note>
+Earlier versions of Bethel ChMS left converted visitors out of the new-visitor counts. So past months' new-visitor figures may now be higher, and conversion rates lower, than you remember. The new figures are the accurate ones.
+</Note>
 
 ## Choose the right dashboard
 
