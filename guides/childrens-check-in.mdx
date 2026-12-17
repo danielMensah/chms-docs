@@ -1,0 +1,443 @@
+---
+title: "Children's Check-in"
+sidebarTitle: "Children's Check-in"
+description: "Keep a register of the children in your care during a service, hand each child back to the right adult, and see later who was there and who collected them."
+---
+
+**Children's Check-in** is for churches where parents leave their children with children's workers during the service. Workers use a simple full-screen page on a tablet to check each child in, see who is in the room at any moment, and record who collected each child and which worker released them.
+
+The children's register is separate from your members and visitors. A child on it never becomes a member or a visitor, never counts as absent and is never sent a campaign. If you want to check in children who are already members, along with the rest of their family, use [household check-in](/guides/recording-attendance#household-check-in) instead.
+
+<Info>
+**Who can do this:** Org Owner, Org Admin and Branch Admin can use the check-in screen and look after the records. Volunteers with the **Children's Team** role can use the check-in screen only. Only an Org Owner or Org Admin can turn Children's Check-in on or off.
+</Info>
+
+<Warning>
+A tool can't decide who is safe to collect a child. A worker must always look at who is at the door. The points here about data protection, insurance and Ofsted are things to check with your own advisers. They aren't legal advice.
+</Warning>
+
+## Who can use it
+
+| Role | Check-in screen | Records, holds and deletion | Branch settings and screen code | Turn it on or off |
+| --- | --- | --- | --- | --- |
+| **Org Owner**, **Org Admin** | Any branch | Any branch | Any branch | Yes |
+| **Branch Admin** | Own branch | Own branch | Own branch | No |
+| **Children's Team** | Own branch | No | No | No |
+| **Editor**, **Treasurer**, **Care Manager** | No | No | No | No |
+
+**Children's Team** is the role for your volunteers. They sign in and go straight to the check-in screen. They can't open members, events or any other church records, and they have no menu. The only other page they use is their own [Sign-in and security](/guides/account-security#see-and-sign-out-your-devices).
+
+During a service, a volunteer can search for any family on your branch's register, and see their names, ages, phone number and allergy notes. They can add and correct families, remove a child who no longer comes, and change or delete an allergy note. They can't change or delete a past visit.
+
+## Before you start
+
+Your church is responsible for this register under data protection law. It is the **data controller**, which means it decides what is kept and why. Do these things before the first service:
+
+1. **Complete a data protection impact assessment (DPIA).** This is a written check of the risks of keeping the information, and what you do about them.
+2. **Tell parents** in your privacy notice what you keep about them and their children, and for how long. See [What is kept, and for how long](#what-is-kept-and-for-how-long).
+3. **Agree with your insurer** how long to keep attendance records. Some insurers set a minimum.
+4. **Give each volunteer their own account.** Never share one.
+5. **Set up the tablet's own lock**, so nobody can leave the check-in page. See [Lock the tablet](#lock-the-tablet).
+
+The Bethel ChMS team has a DPIA template and privacy notice wording you can start from. Email [hello@bethelware.app](mailto:hello@bethelware.app) to ask for them. They are drafts for you to adapt, so have your own adviser check the result.
+
+The service must also be in [Events](/guides/managing-events), on the right day and at the right branch. The check-in screen lists only today's services.
+
+## Turn it on
+
+**Who can do this:** Org Owner, Org Admin
+
+Children's Check-in is off until you turn it on. You do it once for the whole church.
+
+<Steps>
+  <Step title="Open the card">
+    In the sidebar, open **Organisation** and click **Settings**. Find the **Children's Check-in** card.
+  </Step>
+  <Step title="Read the privacy notes">
+    The card shows what is stored, how long it is kept and what your church is responsible for.
+  </Step>
+  <Step title="Accept and turn on">
+    Tick **I have read and accept this on behalf of my organisation**, then click **Turn on**.
+  </Step>
+</Steps>
+
+Bethel ChMS stores your name, your role, the date and the wording you accepted. **Read privacy notes** shows that wording again.
+
+### Choose how long to keep attendance records
+
+Under **Keep attendance records for**, choose **1 year**, **3 years** or **6 years**. It starts at 3 years. Agree the period with your insurer before the first service, and write down why you chose it.
+
+If you choose a shorter period, the card first says how many attendance records it would delete tonight and asks you to confirm. Deleted records can't be brought back.
+
+### Turn it off
+
+**Turn off** closes the check-in screen at every branch. You can't turn it off while a service is still open on the check-in screen, and the message names the branch.
+
+Your records stay. Admins can still read them, and they keep being deleted on schedule. Volunteers can still sign in, but the screen only says that Children's Check-in is off. To turn it on again, you accept the privacy notes again.
+
+## Set up your branch
+
+**Who can do this:** Org Owner, Org Admin, and a Branch Admin for their own branch
+
+Org Owners and Org Admins open **Branches** and choose the branch. Branch Admins open **Branch settings**. The **Children's Check-in** card is on the [branch page](/guides/branch-management#the-branch-page) while the feature is on.
+
+### How families sign in and out
+
+| Choice | How it works | Good to know |
+| --- | --- | --- |
+| **Pick-up number** | Each family gets a new number at every service. A worker writes it on the child's sticker and gives it to the parent. The parent shows it to collect the children. | Every branch starts with this. Under **Digits**, choose 3 or 2. If the 2-digit numbers run out, the screen gives 3-digit numbers. |
+| **Parent's phone number** | Parents type their mobile number on the tablet to sign their children in and out. | Easier for parents, but less secure. See [The limits of phone sign-out](#the-limits-of-phone-sign-out). |
+
+Click **Save**. A change starts with the next service you open. A service that is already open keeps its method.
+
+### Screen code
+
+The **Screen code** is one 4-digit code for the whole branch. Workers enter it to open a service, to uncover the screen and to exit. It stays the same until an admin changes it.
+
+- **Show code** shows it. Any admin of the branch can do this on their own phone or computer, but not in a browser that is still locked to the check-in screen.
+- **Change code** sets a new one. Type 4 digits, or click **Use a random code**. The new code works at once on every tablet at the branch, and the old one stops working. Tell your team.
+
+The app never shows the code to volunteers. Tell it to them in person, and don't write it on the tablet.
+
+<Warning>
+Change the code when someone leaves the team, and deactivate their account the same day. See [When someone leaves the team](#when-someone-leaves-the-team).
+</Warning>
+
+## Add your volunteers
+
+**Who can do this:** Org Owner, Org Admin, and a Branch Admin for their own branch
+
+Open **Users** and click **Add user**. Enter the person's email and name, choose the role **Children's Team** and the branch, then click **Create user**. They get an email to set up their account. The role is offered only while Children's Check-in is on. See [Add a user](/guides/user-management#add-a-user).
+
+Each volunteer needs their own account:
+
+- The record of each check-in and sign-out keeps which account was used. With a shared account, nobody can tell who it was.
+- You can stop one person's access without stopping everyone else's.
+- Every account needs [two-step verification](/guides/account-security), with a code from an app on that person's own phone. Ask volunteers to set it up at home, not at the door on Sunday, and to bring that phone. They need a code each time they sign in on the tablet.
+
+### When someone leaves the team
+
+Do both of these on the same day:
+
+1. [Deactivate them](/guides/user-management#deactivate-or-reactivate-a-user) on the **Users** page. They are signed out of every device.
+2. Open the branch's page and click **Change code**. Then tell the rest of the team the new code.
+
+If they were signed in on a tablet during a service, that tablet is signed out too. Nothing is lost. Another worker signs in and joins the service.
+
+## Lock the tablet
+
+When a worker opens a service, that browser stays on Children's Check-in. The Back button, a reload, a new tab or the address of another page of your records all lead back to it. The only ways out are **Exit** with the screen code, and signing out.
+
+The lock works inside one browser. It does **not** stop someone who:
+
+- closes the browser or opens another app
+- reads a Bethel ChMS page that was already open in another tab
+- opens a public page that needs no sign-in, such as your kiosk
+- has the technical knowledge to remove the lock from the browser
+- looks at the screen over a worker's shoulder.
+
+So use the tablet's own lock as well, at every service:
+
+<Tabs>
+  <Tab title="iPad: Guided Access">
+    **Once:** open the iPad's **Settings**, then **Accessibility**, then **Guided Access**, and turn it on. In **Passcode Settings**, set a passcode that isn't your screen code. In **Display Auto-Lock**, choose a long time.
+
+    **At each service:** open the check-in screen, triple-click the top button (or the Home button on an older iPad), then tap **Start**.
+
+    **To end it:** triple-click again, enter the Guided Access passcode, then tap **End**.
+  </Tab>
+  <Tab title="Android: app pinning">
+    **Once:** open the tablet's **Settings**, then **Security**, then **App pinning**. Turn it on, and set it to ask for the tablet's PIN before unpinning. Some makers put it in another place, so search Settings for "pin".
+
+    **At each service:** open the check-in screen, open the list of recent apps, tap the app's icon and choose **Pin**.
+
+    **To end it:** swipe up and hold, or hold **Back** and **Overview**, then enter the PIN.
+  </Tab>
+</Tabs>
+
+Three more habits keep it safe:
+
+- Sign in on the tablet with a **Children's Team** account, not an owner's or an admin's. If someone gets past the lock, that account opens no other church records.
+- Close every other tab before you open a service.
+- If you plan to print, try **Print list** with the tablet locked before your first service.
+
+## Open a service
+
+<Steps>
+  <Step title="Open the check-in screen">
+    Sign in on the tablet. A volunteer goes straight to the check-in screen. An admin opens **Church life**, clicks **Children's Check-in**, then **Open check-in screen**.
+  </Step>
+  <Step title="Choose the service">
+    Under **Today's services**, tap the service. If there are none, the screen says "No service today. Ask an admin to add one in Events."
+  </Step>
+  <Step title="Say who is on duty">
+    Under **Workers on duty**, tap the names of the workers who are here, or type a name and tap **Add**. Names used at your branch in the last 8 weeks are offered. You need at least one, and we recommend at least two adults.
+  </Step>
+  <Step title="Enter the screen code">
+    Enter the **Screen code** and tap **Open service**.
+  </Step>
+</Steps>
+
+Admins also see **Show code** under the keypad, but only before a service is opened on that tablet. Ten wrong codes in 15 minutes pause opening for that person for up to 15 minutes.
+
+**A second tablet** works the same way. Choose the service, tap **Join service** and enter the code. Both tablets show the same children and follow each other's changes within about 15 seconds.
+
+**Change workers**, at the top of the screen, adds or removes a worker during the service. At least one must stay on duty. A worker you remove stays on the records of the children they released.
+
+The names under **Workers on duty** are typed, not checked against your users. The record keeps them separately from the account that is signed in on the tablet, so check that the right people are listed.
+
+<Note>
+Clicking **Sign out** in Bethel ChMS on another device signs you out everywhere, including a tablet you're signed in on. If that happens, sign in on the tablet again and tap **Join service**. No check-in is lost.
+</Note>
+
+## Check children in
+
+Tap **Check in**. Under **Mobile number or name**, type the parent's full mobile number, or at least 2 letters of a child's or adult's name, and tap **Search**. It doesn't matter whether a number starts with 07 or +44.
+
+### A family that has been before
+
+1. Tap the family.
+2. Under **Who came today?**, tick the children who came.
+3. Tap **Check in**.
+
+If a child's age was last confirmed over a year ago, the screen asks for it again. A brother or sister who arrives later gets the family's same pick-up number.
+
+On the same screen:
+
+- **Add a child** adds a new brother or sister.
+- **Change details** corrects a name, an age or the mobile number. Here you can also remove a child who no longer comes: tap **Remove** with the child's name, once that child is signed out. They no longer appear at check-in and their allergy note is deleted. Their past visits stay on the record.
+
+### A new family
+
+1. Tap **New family**.
+2. Enter the parent or guardian's first name, last name and mobile number.
+3. Enter each child's first name, last name and age in years, from 0 to 17. **Add another child** adds more.
+4. Tap **Check in**.
+
+Each family has one adult and one mobile number on record, and both are needed. If the number already belongs to a family at your branch, the screen says whose it is and offers **Use this family**, so you don't make a second one. When another adult brings the children, find the family by a child's name. When another adult collects them, choose **Someone else** at sign-out.
+
+### Give out the pick-up number
+
+If your branch uses **Pick-up number**, the screen then shows the family's number in large figures. Write it on each child's sticker and give the same number to the parent.
+
+### Allergy or medical note
+
+Each child can have a short **Allergy or medical note**, up to 200 characters. Ask the parent first. You can save the note only after you tick "The parent or guardian agreed that we may keep this note."
+
+- A child with a note has an **Allergy** mark on the list and when they are signed out. Tap the mark to read the note. It also works without the internet.
+- The note is never shown on the **Parent screen**, on the printed list or in an exported register.
+- To delete the text at once, tap **Change note**, then **Delete note**.
+
+A note is not a medical plan. Keep asking parents about anything serious, every time.
+
+## See who is in the room
+
+The main screen shows how many children are in, and lists them.
+
+- **In now** lists the children who are still in, with their age and the time they came in.
+- **Left** lists the children who have gone. If a child was signed out by mistake, tap **Check in again**. It makes a new entry, and the sign-out stays on the record.
+
+**Hide screen** covers the list at once. If nobody touches the tablet for 5 minutes, the list covers itself. Only the service name and a keypad are then shown. Enter the screen code to go on.
+
+### Print the list
+
+**Print list** is for churches with a printer. The sheet has the service, the time, every child still in with their age, the adult's name and phone number, and an empty box beside each child. Print it when most families have arrived. In an evacuation, tick each child as they come out.
+
+The sheet has children's names and parents' phone numbers on it. Don't leave it lying around, and shred it after the service.
+
+## Sign children out
+
+A number or a phone is a check, not proof. A worker must always look at who is collecting. Children's Check-in doesn't hold a list of who may collect a child, and it doesn't check the name you type.
+
+### With a pick-up number
+
+<Steps>
+  <Step title="Enter the number">
+    Tap **Sign out**, type the number the parent shows you and tap **Find children**. If the screen says "No children with that number.", check the number with the parent.
+  </Step>
+  <Step title="Check which children are leaving">
+    All of that family's children who are still in are ticked. Untick a child who is staying.
+  </Step>
+  <Step title="Say who is collecting">
+    Under **Collected by**, keep the adult on record, or choose **Someone else** and type their name.
+  </Step>
+  <Step title="Say who is releasing them">
+    Under **Released by**, choose the worker who hands the children over.
+  </Step>
+  <Step title="Sign them out">
+    Tap the **Sign out** button at the end.
+  </Step>
+</Steps>
+
+**A lost number.** Tap **Sign out**, then **Lost number**, and find the child by name. Enter who is collecting, who is releasing them and a reason. The record then says "Signed out without a number". Take extra care about who the person is: ask them for the child's full name and the phone number they gave.
+
+The **Sign out** button beside a child on the list works in the same way as a lost number, so use the large **Sign out** button whenever the parent has their number. In both cases only the child you chose is ticked, so tick any brother or sister who is leaving too.
+
+If a child was already signed out, for example on another tablet, the screen says **Already signed out**. Check straight away who collected them.
+
+### With the parent's phone number
+
+If your branch uses **Parent's phone number**, tap **Parent screen** on the tablet and turn it to face the parents. It shows one field, **Your mobile number**, and never a list of children.
+
+1. The parent types their full mobile number and taps **Find my children**.
+2. They see the first names of their own children, each with **Sign in** or **Sign out**.
+3. After each use, or 30 seconds without a touch, the screen goes back to the empty field.
+
+A worker adds a new family, or a new child, from the team's list. To go back to it, press and hold **Team**, then enter the screen code.
+
+When a parent signs a child out, the team's list says "Signed out by the parent on the tablet. Bring them out:" with the child's name, for 15 minutes. Use a second tablet for the team, so a worker sees it straight away.
+
+A worker can also sign a child out for a parent. Tap **Sign out** beside the child, and fill in **Collected by** and **Released by**. Workers do this from the team's list, not the **Parent screen**.
+
+### The limits of phone sign-out
+
+- Anyone who knows the parent's number can find the children and sign them out on the tablet. That can be a friend, a relative or a parent who should not collect.
+- When a parent signs a child out on the tablet, the record does **not** say who collected the child or which worker handed them over. It says only that the parent's number was used, because a typed number proves nothing more.
+- A worker must still check who is at the door before handing over a child.
+- Five wrong numbers in a row cover the screen until a worker enters the code.
+
+<Warning>
+If a certain person must not collect some children at your church, use **Pick-up number**. Children's Check-in has no "do not release to" note, so keep those instructions with your safeguarding lead and make sure the workers on duty know.
+</Warning>
+
+## End the service
+
+Tap **End service** when every child has left. If children are still in, the screen names them and needs a reason. Don't write names in the reason, because the children are already listed on the record. Those children are marked "Not signed out".
+
+Every tablet then goes back to the list of services and stays locked. If you ended it by mistake, tap the service, then **Open again**, before the end of the day. The reason you gave is then removed.
+
+A service that nobody ends closes by itself at midnight. If it runs past midnight and ends before noon, such as a night vigil, it closes at noon. At closing time every tablet on it is signed out, and any child still in is marked "Not signed out". Nobody can change a service after it has closed.
+
+### Leave the screen
+
+Press and hold **Exit**, then enter the screen code. A volunteer is signed out of that tablet. An admin goes to the Children's Check-in records. End Guided Access or unpin the app afterwards.
+
+## When something goes wrong
+
+### There is no internet
+
+The list stays on the screen, with a message such as "No internet. This is the list as of 10:42." **Don't close or reload the page, and don't switch the tablet off.** The list would be gone until the internet is back.
+
+1. Check-in and sign-out are paused, so carry on with paper. For each child, write the name, the time, who collected them and which worker released them.
+2. **Print list** still works if your printer does, but without phone numbers.
+3. The tablet doesn't cover itself while there is no internet, so keep it out of sight of visitors.
+4. When the internet is back, the list refreshes by itself. Sign each child out from your paper notes. The time on the record is the time you enter it, so keep the paper with your records.
+
+A screen that was already covered, or on the **Parent screen**, stays there, because the code can't be checked without the internet. Use another tablet or a printed list.
+
+Catch up before the service closes at midnight, because a closed service can't be changed.
+
+### An evacuation
+
+Take the tablet with you, and the printed list if you have one. The list stays on the screen when you walk out of Wi-Fi. Count the children against the number at the top. Don't sign children out on the tablet until everyone is safe. Your church's own fire plan comes first.
+
+### Nobody knows the code
+
+On a covered screen, at **Exit** or on the **Parent screen**, tap **Forgot the code?** under the keypad. An admin can see the code on the branch's page, on any phone or computer, and tell you. If you can't reach an admin by phone but one is there, they can do this on the tablet:
+
+1. Under **Forgot the code?**, tap **Sign out**. It needs no code, and no check-in is lost.
+2. Sign in with the admin's own account, choose the service and tap **Show code**.
+3. Enter the code to join the service again.
+
+Five wrong codes in a row sign the tablet out. Sign in and join the service again.
+
+## Look up past services
+
+**Who can do this:** Org Owner, Org Admin, and a Branch Admin for their own branch
+
+In the sidebar, open **Church life** and click **Children's Check-in**. It lists past services, newest first, with the number of children, the workers, and how many entries were signed out without a number or never signed out.
+
+- Open a service to see each child's name and age, the adult, the times in and out, who collected them, who released them and how they were signed out.
+- **Search** finds every visit you still hold for a child's or adult's name. It doesn't search the names of other people who collected. Open a name under **Families** for the family's page.
+- **Export CSV** makes a spreadsheet file of one service, or of up to 12 months. It has the names, the times, who collected and who released each child, and any reason given. It has no phone numbers and no allergy notes.
+
+### How a sign-out is recorded
+
+| The record says | What happened | Who collected and who released |
+| --- | --- | --- |
+| **Pick-up number** | A worker signed the child out with the family's number. | Both recorded |
+| **Signed out without a number** | A worker used **Lost number**, or signed the child out from the list. | Both recorded, with the reason |
+| **By a worker** | A worker signed the child out at a branch that uses phone numbers. | Both recorded |
+| **Signed out by the parent on the tablet** | Someone typed the parent's number on the Parent screen. | Neither recorded |
+| **Not signed out** | The service ended or closed with the child still in. | Neither recorded |
+
+### A branch you have deleted
+
+Children's records are not deleted with the branch. They are kept until their period ends. Org Owners and Org Admins can still open them: in **Children's Check-in**, choose the branch beside **Deleted branches with records**. You can search, export, download, keep and delete as for any other branch, but you can't open a service there, so you can't correct a name, an age or a phone number. If a parent asks for a correction, email [hello@bethelware.app](mailto:hello@bethelware.app). Branch Admins can't see these records.
+
+## The Children figure in attendance
+
+A service with a children's register shows **Children** as a separate number on today's card on the [Dashboard](/guides/dashboards#upcoming-events) and on the service's [attendance page](/guides/recording-attendance#open-the-attendance-page). Each child counts once. The number is never added to your attendance total, so your totals and reports don't change. Everyone who can open those pages, including Editors, sees the number and never a name.
+
+## What is kept, and for how long
+
+This happens every night by itself, also after you turn Children's Check-in off.
+
+| What | When it is deleted |
+| --- | --- |
+| The phone number and allergy notes of a family that came on one date | 30 days after that date |
+| The phone number and allergy notes of a family that came on two or more dates | 6 months after their last visit |
+| Attendance: the child and their age that day, the adult, the times, the pick-up number, who collected, who released, how they were signed out, any reason given and which accounts were used | After the period you chose: 1, 3 or 6 years from the date of the service |
+| The children's and adult's names | With the last attendance record that needs them |
+| The names of the workers on duty, and the reason a service was ended | After the same period, once none of that service's attendance records are left |
+
+A log of deletions is kept for 6 years. It says who deleted records, when and how many, never whose.
+
+Files you export, lists you print and notes you write on paper are yours to look after and delete.
+
+A family whose phone number has been deleted no longer appears in search at check-in. If they come back, add them as a new family.
+
+<Warning>
+If your church's Bethel ChMS account is closed, all of these records are deleted once it has been paused for 12 months, at the next monthly clean-up, kept records included. Download what you need first. While an account is paused, nobody can open the check-in screen or the records, and the nightly deletion carries on.
+</Warning>
+
+### Keep a record
+
+If there is a concern about a child, open the family's page and click **Keep this record** beside the child's name. Enter a reason and click **Keep record**. Nothing about that child or their family is then deleted until an admin clicks **Remove hold**. If two children in a family are on hold, both holds must be removed. After that, anything past its period is deleted the same night. Only admins see a hold or its reason. **Records on hold** lists them all.
+
+While a record is on hold, nobody can change the family's names or phone number on the check-in screen, or remove a child or an allergy note. The screen says "Ask an admin." Checking in, confirming an age, adding a child and adding to a note still work.
+
+Children's Check-in is not a place for safeguarding case notes. Keep the reason short, and write the concern itself in your own safeguarding records.
+
+### When a parent asks for their details
+
+Search for the name and open the family's page. Records are kept for each branch, so if the family has been to more than one of your branches, do this at each one.
+
+- **Download this family's record** makes one file with the family's details and visits, notes included. Read it before you send it, because it also has the names of workers and of other people who collected the children.
+- **Delete contact details** deletes the phone number and the allergy notes now. Names and attendance stay.
+- **Delete everything** deletes the family, the children and their attendance. It can't be undone, so it asks you to type the child's last name.
+
+Two things are not in the download, and the page tells you when they apply:
+
+- **A record on hold.** Take advice before you send anything.
+- **The reason a service was ended**, because it can name other families. Check it on the service's page.
+
+When you delete everything, the reason a service was ended can stay if another family's child was still in. Check it on the service's page too.
+
+Nothing can be deleted while a record in the family is on hold, or while a child is still signed in to an open service.
+
+To correct a name, an age or a phone number, use **Change details** on the check-in screen while a service is open. This isn't possible once the family's contact details have been deleted, or at a branch you have deleted. A sign-out can never be changed.
+
+## Ofsted and long services
+
+This part is for churches in England. Other parts of the UK have their own rules.
+
+Looking after young children while their parents are elsewhere can be childcare that must be registered with Ofsted. A crèche may be exempt if it looks after children under 8 for no more than 4 hours a day, the parents stay close enough to come at once, and it is a short-term convenience for them, without commitment. All three must be true. A long service, or two services on one day, can take you past 4 hours.
+
+Check the [exemptions on GOV.UK](https://www.gov.uk/guidance/childcare-registration-exemptions) and ask Ofsted about your own case. The times in your records can help you show how long children are with you. The Bethel ChMS team can't tell you whether you are exempt.
+
+## What it doesn't do
+
+- It has no groups or rooms, and no warnings about how many adults you need for the children.
+- It doesn't print labels, and it doesn't text or email parents.
+- Parents can't sign children in from their own phone.
+- It can't check children in or out without the internet.
+- It doesn't keep DBS checks, accident forms or safeguarding case files.
+
+## Related pages
+
+- [Record attendance](/guides/recording-attendance)
+- [Two-step verification and devices](/guides/account-security)
+- [User management](/guides/user-management)
+- [Branch management](/guides/branch-management)
+- [Roles and permissions](/guides/roles-and-permissions)

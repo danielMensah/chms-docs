@@ -13,7 +13,7 @@ Use **Members** for your member directory: searching and filtering, adding and e
 <Video id="members-in-out" chapter="add" />
 
 <Info>
-**Who can do this:** Org Owner, Org Admin, Branch Admin and Editor can add and edit members. Care Manager (a role for people who follow up members in [Care](/guides/care)) can edit members but cannot add them. Org Owner, Org Admin, Branch Admin and Care Manager can delete members. Editors cannot delete members. See [Roles and permissions](/guides/roles-and-permissions).
+**Who can do this:** Org Owner, Org Admin, Branch Admin and Editor can add and edit members. Care Manager (a role for people who follow up members in [Care](/guides/care)) can edit members but cannot add them. Only Org Owner, Org Admin and Branch Admin can delete members. See [Roles and permissions](/guides/roles-and-permissions).
 </Info>
 
 ## Open the member list
@@ -232,7 +232,7 @@ Each occurrence shows its date and time and is marked **Attended**, **Absent** o
 
 #### Correct a member's attendance
 
-**Who can do this:** Org Owner, Org Admin, Branch Admin, Editor, Care Manager
+**Who can do this:** Org Owner, Org Admin, Branch Admin, Editor
 
 - **Check a member in:** on an occurrence marked **Absent**, click **Check in**.
 - **Remove a check-in made in error:** on an occurrence marked **Attended**, click **Remove**, then **Remove** again to confirm. This cannot be undone.
@@ -332,9 +332,13 @@ Org Owners and Org Admins can email codes to one member with **Email code**, or 
 
 See [Member QR codes](/guides/member-qr-codes) for showing and emailing codes, following up past sends, and wallet cards.
 
+Org Owners, Org Admins and Branch Admins can also print codes on stickers, cards, badges, key tags or a letter. Click **Print** in the member's QR code dialog, or choose **Print QR codes** in the **⋯** menu next to **Filters**. See [Print QR codes](/guides/print-qr-codes).
+
 If pass messages are switched on for your church, Org Owners and Org Admins also see **Message passes** in the **⋯** menu next to **Filters**. It sends a short notice to the passes members have saved in their phone's wallet. See [Pass messages](/guides/wallet-pass#pass-messages).
 
 ## Select members
+
+**Who can do this:** Org Owner, Org Admin, Branch Admin, Editor
 
 To work with several members at once, select them in the list. On tablets and computers, tick the box on each row, or tick the box in the header row to select every member on the page. On a phone, tap **Select** first to show the checkboxes, and **Done** when you finish.
 
@@ -342,7 +346,8 @@ Your selection stays as you move between pages, and a line above the list tells 
 
 The selection bar shows how many members you have selected and offers:
 
-- **Email QR codes**: email the selected members their codes (Org Owner and Org Admin only). See [Email codes to many members](/guides/member-qr-codes#email-codes-to-many-members).
+- **Print QR codes** (**Print** on a phone): print the selected members' codes (Org Owner, Org Admin and Branch Admin only). See [Print QR codes](/guides/print-qr-codes).
+- **Email QR codes** (**QR** on a phone): email the selected members their codes (Org Owner and Org Admin only). See [Email codes to many members](/guides/member-qr-codes#email-codes-to-many-members).
 - **Export**: download a CSV file of just the selected members.
 - **Merge**: merge two records for the same person (Org Owner, Org Admin and Branch Admin only). Select exactly two members from the same branch. See [Duplicates and merging](/guides/duplicates-and-merging).
 
@@ -350,17 +355,19 @@ On tablets and computers, each row also has its own **⋯** menu with **Open mem
 
 ## Export members
 
+**Who can do this:** Org Owner, Org Admin, Branch Admin, Editor
+
 Open the **⋯** menu next to **Filters** and choose **Export CSV**. The file includes every member that matches your current search and filters, so set your filters first. To export only certain members, select them and click **Export** in the selection bar instead.
 
 The file has the columns **First Name**, **Last Name**, **Email**, **Mobile**, **Date of Birth**, **Gender**, **Nationality**, **Address**, **Post Code**, **Status**, **Created At** and **Tags**, followed by a column for each member custom field. Custom fields that have since been removed still appear, marked "(removed)".
 
 On a computer, the file downloads. On a phone or tablet, **Your file is ready** opens first. Tap **Save file**, then save the file or send it on.
 
-For Org Owners, Org Admins and Branch Admins, the same **⋯** menu also has **Possible duplicates** and **Import members**. See [Importing members](/guides/importing-members).
+For Org Owners, Org Admins and Branch Admins, the same **⋯** menu also has **Print QR codes**, **Possible duplicates** and **Import members**. See [Print QR codes](/guides/print-qr-codes) and [Importing members](/guides/importing-members).
 
 ## Delete a member
 
-**Who can do this:** Org Owner, Org Admin, Branch Admin, Care Manager
+**Who can do this:** Org Owner, Org Admin, Branch Admin
 
 <Steps>
   <Step title="Start the delete">
@@ -378,7 +385,7 @@ Deleting a member hides the record from your lists, but it is not removed straig
 
 If the member has an app sign-in, deleting them also ends their [Porter](/guides/porter) access and signs them out. Someone who is also a Bethel ChMS user stays signed in to Bethel ChMS and keeps their access. To remove that, [deactivate them](/guides/user-management#deactivate-or-reactivate-a-user).
 
-Only an Org Owner or Org Admin can delete a member who has Porter access or a pending Porter invitation. Branch Admins and Care Managers see a message asking them to check with an Org Owner or Org Admin.
+Only an Org Owner or Org Admin can delete a member who has Porter access or a pending Porter invitation. Branch Admins see a message asking them to check with an Org Owner or Org Admin.
 
 ## Duplicate members
 
@@ -394,6 +401,7 @@ See [Duplicates and merging](/guides/duplicates-and-merging) for the full steps 
 
 - [Visitors](/guides/visitors)
 - [Member QR codes](/guides/member-qr-codes)
+- [Print QR codes](/guides/print-qr-codes)
 - [Wallet pass](/guides/wallet-pass)
 - [Care](/guides/care)
 - [Households](/guides/households)

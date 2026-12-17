@@ -1,10 +1,10 @@
 ---
 title: "Roles and permissions"
 sidebarTitle: "Roles and permissions"
-description: "Understand the six roles in Bethel ChMS, the separate Porter access levels, what each one can do, and how organisation-wide and branch access work."
+description: "Understand the seven roles in Bethel ChMS, the separate Porter access levels, what each one can do, and how organisation-wide and branch access work."
 ---
 
-Bethel ChMS uses six roles to control what people can see and do. Each role works at one of two levels: across your whole **organisation**, or within a single **branch**.
+Bethel ChMS uses seven roles to control what people can see and do. Each role works at one of two levels: across your whole **organisation**, or within a single **branch**.
 
 Your **organisation** is your church network. It contains all your branches, members and settings. A **branch** is one congregation or site within it.
 
@@ -14,16 +14,17 @@ If your church uses **Porter**, people can also hold a separate Porter access le
 If you used Bethel ChMS before, the **Care Manager** role was previously called Backslider Manager, and the area it works in is now called **Care**.
 </Note>
 
-## The six roles
+## The seven roles
 
 | Role | Works across | In short |
 | --- | --- | --- |
 | **Org Owner** | The whole organisation | Full control, including billing, ownership and deleting the organisation |
 | **Org Admin** | The whole organisation | Headquarters oversight and administration across every branch |
-| **Branch Admin** | One branch | Runs one branch, including its members, events, attendance, visitors, care and users |
+| **Branch Admin** | One branch | Runs one branch, including its members, events, attendance, visitors, care and Editors |
 | **Editor** | One branch | Adds and updates records in one branch, but cannot delete them |
 | **Treasurer** | One branch | **Gifting & Donations** only |
 | **Care Manager** | One branch | **Members** and **Care** only |
+| **Children's Team** | One branch | The **Children's Check-in** screen only |
 
 <Tip>
 On a computer, your own role is shown at the top of the sidebar, under your organisation's name.
@@ -43,15 +44,17 @@ Think of this role as headquarters oversight and administration. Most day-to-day
 
 ### Branch Admin
 
-Branch Admins have full control within their own branch. They can create, edit and delete members, events, locations, attendance records and visitors. They work Care cases, set up absence rules for their branch, and can invite other Branch Admins and Editors to their branch.
+Branch Admins have full control within their own branch. They can create, edit and delete members, events, locations, attendance records and visitors. They work Care cases, set up absence rules for their branch, print members' QR codes, and can invite and manage the Editors and Children's Team in their branch.
 
-Branch Admins do not see **Update Campaigns** or **Gifting & Donations**. Update campaigns are run by Org Owners and Org Admins, and giving records are kept by Org Owners, Org Admins and Treasurers. Branch Admins also cannot give Porter access.
+On the **Users** page, Branch Admins see only the people in their own branch. Only Org Owners and Org Admins can add, change or deactivate a Branch Admin, Treasurer or Care Manager.
+
+Branch Admins do not see **Update Campaigns** or **Gifting & Donations**. Update campaigns are run by Org Owners and Org Admins, and giving records are kept by Org Owners, Org Admins and Treasurers. Branch Admins also cannot create branches, give Porter access or see your church's plan and billing.
 
 This is the right role for a local church administrator or branch pastor who manages their own congregation's data.
 
 ### Editor
 
-Editors can create and edit records within their branch, including members, events, locations, attendance and visitors. They can also work Care cases in their branch: **Member care**, **Visitor care** and **Pastoral care**. They cannot delete records (apart from removing someone from an attendance list), manage users, set up absence rules or Care settings, or access update campaigns.
+Editors can create and edit records within their branch, including members, events, locations, attendance and visitors. They can also work Care cases in their branch: **Member care**, **Visitor care** and **Pastoral care**. They cannot delete records (apart from their own care notes and removing someone from an attendance list), manage users, import or merge members, print QR codes, replace an event's check-in QR code, empty the Member care list, set up absence rules or Care settings, or access update campaigns.
 
 Assign this role to volunteers or staff who need to enter data but should not remove anything or invite other users.
 
@@ -73,21 +76,29 @@ In their branch, Care Managers can:
 
 - Work cases on all three Care tabs (**Member care**, **Visitor care** and **Pastoral care**): add notes, change the status, assignee and due date, and open new pastoral care cases.
 - Convert a visitor in Visitor care into a member.
-- View, edit and delete member records.
+- View and edit member records.
 - Be assigned Care cases, including automatically.
 
-Care Managers cannot add new members, open the **Visitors** page, add visitors to Visitor care by hand, set up **Absence rules** or open Care settings. If they try to open any other page, Bethel ChMS takes them back to **Member care**.
-
-When you choose this role, the form shows: "Care & Members only. Can view, edit and delete members in their branch. Cannot configure absence rules or access other pages."
+Care Managers cannot add, delete or export members, empty the Member care list, open the **Visitors** page, add visitors to Visitor care by hand, set up **Absence rules** or open Care settings. If they try to open any other page, apart from **What's New** and their own **Sign-in and security** page, Bethel ChMS takes them back to **Member care**.
 
 Assign this role to pastoral care team members who need to follow people up without wider access to church records. See [Care](/guides/care) for how follow-up works.
+
+### Children's Team
+
+Children's Team is the role for volunteers who look after children during a service. They work in one branch and go straight to the **Children's Check-in** screen when they sign in. They have no sidebar, and any other page takes them back to that screen, apart from **What's New** and their own **Sign-in and security** page.
+
+On the check-in screen they can open a service with the branch's screen code, check children in, see who is in the room and sign children out. They cannot see past services, records on hold or the screen code.
+
+You can give this role only while Children's Check-in is on. When you choose it, the form shows: "Children's Check-in screen only. Cannot open members, events or any other page."
+
+Give each volunteer their own account. See [Children's Check-in](/guides/childrens-check-in).
 
 ## Organisation-wide and branch roles
 
 Roles fall into two groups based on what they can see:
 
 - **Organisation-wide roles** (**Org Owner** and **Org Admin**) can see data across all branches. Branch-level pages let them select a branch and manage supported records in that branch.
-- **Branch roles** (**Branch Admin**, **Editor**, **Treasurer** and **Care Manager**) only see their own branch. They work with the data they're responsible for and have no visibility into other branches' records.
+- **Branch roles** (**Branch Admin**, **Editor**, **Treasurer**, **Care Manager** and **Children's Team**) only see their own branch. They work with the data they're responsible for and have no visibility into other branches' records.
 
 Every branch role must be given a branch. If you choose one of these roles without a branch, the form shows "Branch is required for this role".
 
@@ -104,11 +115,11 @@ Org Owners and Org Admins choose the branch they're working in with the branch s
 - **On a computer:** the branch selector sits at the top of the sidebar, under your organisation's name.
 - **On a tablet or phone:** tap the branch chip in the top bar of a branch-level page to open the **Branch** sheet, then pick a branch. Tablets also have the selector in the **More** menu.
 
-Branch Admins, Editors, Treasurers and Care Managers never see the branch selector. Bethel ChMS always uses their assigned branch. See [Find your way around](/getting-started/find-your-way-around) for more on the sidebar and menus.
+Branch Admins, Editors, Treasurers, Care Managers and the Children's Team never see the branch selector. Bethel ChMS always uses their assigned branch. See [Find your way around](/getting-started/find-your-way-around) for more on the sidebar and menus.
 
 ## What each role sees in the sidebar
 
-Everyone except Treasurers and Care Managers sees **Dashboard** at the top of the sidebar, followed by these groups:
+The Children's Team has no sidebar. Everyone else except Treasurers and Care Managers sees **Dashboard** at the top of the sidebar, followed by these groups:
 
 | Role | People | Church life | Giving & outreach | Organisation |
 | --- | --- | --- | --- | --- |
@@ -120,7 +131,9 @@ Everyone except Treasurers and Care Managers sees **Dashboard** at the top of th
 
 For Branch Admins and Editors, **Groups** appears under the name their branch uses for groups. Some items, such as **Care**, **Gifting & Donations** and **Update Campaigns**, only appear if your plan includes them. See [Feature availability by plan](/guides/feature-availability-by-plan).
 
-When Porter is switched on and your own member record has a Porter access level, a **Porter** link also appears in the sidebar. Treasurers and Care Managers do not see this link.
+While Children's Check-in is on, or your church still has records from it, Org Owners, Org Admins and Branch Admins also see **Children's Check-in** under **Church life**.
+
+When Porter is switched on and your own member record has a Porter access level, a **Porter** link also appears in the sidebar. Treasurers, Care Managers and the Children's Team do not see this link.
 
 When Rhema is switched on for your church, Org Owners and Org Admins also see **Rhema** above **Dashboard**. No other role sees it. Rhema lets you ask about your church's records in your own words. See [Rhema](/guides/rhema).
 
@@ -132,10 +145,11 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | --- | --- |
     | Manage org settings | Full access |
     | Manage branches | Create, edit, duplicate, copy resources and delete |
-    | Manage users | Invite and manage Org Admin, Branch Admin, Editor, Treasurer and Care Manager users |
+    | Manage users | Invite and manage Org Admin, Branch Admin, Editor, Treasurer, Care Manager and Children's Team users |
     | Porter access | Give, change and remove Porter access when Porter is switched on |
     | Two-step verification and devices | Reset another user's two-step verification, or sign them out of all devices. Not on your own row or the Org Owner's |
     | Member QR codes | Show any member's code, email codes to one member or many, and see past sends |
+    | Print QR codes | Any branch, through branch selector |
     | Wallet pass | Change the church's pass on the **Wallet pass** page, and each branch's own pass links where your church has live passes |
     | Pass messages | Send and see past messages, when pass messages are switched on |
     | Add several people at once to a household or ministry | Through branch selector |
@@ -148,6 +162,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Manage events | Full access through branch selector |
     | Manage locations | Full access through branch selector |
     | Record attendance | Full access through branch selector |
+    | Children's Check-in | Full access in any branch. Turn it on or off, and choose how long records are kept |
     | Manage custom fields | Full access |
     | Manage tags | Full access |
     | Manage billing and currency | Full access |
@@ -160,10 +175,11 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | --- | --- |
     | Manage org settings | Limited access |
     | Manage branches | Create, edit, duplicate and copy resources |
-    | Manage users | Invite and manage Org Admin, Branch Admin, Editor, Treasurer and Care Manager users |
+    | Manage users | Invite and manage Org Admin, Branch Admin, Editor, Treasurer, Care Manager and Children's Team users |
     | Porter access | Give, change and remove Porter access when Porter is switched on |
     | Two-step verification and devices | Reset another user's two-step verification, or sign them out of all devices. Not on your own row or the Org Owner's |
     | Member QR codes | Show any member's code, email codes to one member or many, and see past sends |
+    | Print QR codes | Any branch, through branch selector |
     | Wallet pass | Change the church's pass on the **Wallet pass** page, and each branch's own pass links where your church has live passes |
     | Pass messages | Send and see past messages, when pass messages are switched on |
     | Add several people at once to a household or ministry | Through branch selector |
@@ -176,6 +192,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Manage events | Full access through branch selector |
     | Manage locations | Full access through branch selector |
     | Record attendance | Full access through branch selector |
+    | Children's Check-in | Full access in any branch. Turn it on or off, and choose how long records are kept |
     | Manage custom fields | Full access |
     | Manage tags | Full access |
     | Manage billing and currency | View only |
@@ -186,12 +203,13 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
   <Accordion title="Branch Admin">
     | Capability | Access |
     | --- | --- |
-    | Manage org settings | Read-only where visible |
+    | Manage org settings | Read-only. Does not see your church's plan or billing |
     | Manage branches | Own branch only: edit its details and its Quick Find switch from **Branch settings**. An Org Owner or Org Admin adds and removes branches from **Branches** |
-    | Manage users | Invite and manage Branch Admin and Editor users in own branch |
-    | Porter access | No access. Can see who has Porter on the **Users** page |
+    | Manage users | See everyone in own branch. Invite and manage its Editor and Children's Team users |
+    | Porter access | No access. Can see who in own branch has Porter on the **Users** page |
     | Two-step verification and devices | Own account only. Cannot reset anyone else's two-step verification or sign them out |
     | Member QR codes | Show the code of any member in own branch. Cannot email codes |
+    | Print QR codes | Own branch |
     | Wallet pass | No access. Can see own branch's pass links where your church has live passes |
     | Add several people at once to a household or ministry | Own branch |
     | Rhema | No access |
@@ -203,6 +221,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Manage events | Full access in own branch |
     | Manage locations | Full access in own branch |
     | Record attendance | Full access in own branch |
+    | Children's Check-in | Check-in screen, past services, holds, deletion and branch settings in own branch. Cannot turn it on or off |
     | Manage tags | Full access; changes apply organisation-wide |
     | Gifting & Donations | No access |
     | Delete records | Branch-level records only |
@@ -211,25 +230,27 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
   <Accordion title="Editor">
     | Capability | Access |
     | --- | --- |
-    | Manage org settings | Read-only where visible |
+    | Manage org settings | Read-only. Does not see your church's plan or billing |
     | Manage branches | No access |
     | Manage users | No access |
     | Porter access | No access |
     | Two-step verification and devices | Own account only. Cannot reset anyone else's two-step verification or sign them out |
     | Member QR codes | Show the code of any member in own branch. Cannot email codes |
+    | Print QR codes | No access |
     | Wallet pass | No access |
     | Add several people at once to a household or ministry | Own branch |
     | Rhema | No access |
     | Manage members | Create and edit in own branch, no delete |
     | Manage visitors | Create and edit in own branch, no delete |
-    | Care cases | All three Care tabs in own branch, including adding visitors to Visitor care by hand |
+    | Care cases | All three Care tabs in own branch, including adding visitors to Visitor care by hand. Cannot use **Empty list** |
     | Absence rules and Care settings | No access |
     | Manage update campaigns | No access |
-    | Manage events | Create and edit in own branch, no delete |
+    | Manage events | Create and edit in own branch, and cancel an occurrence. Cannot delete an event or replace its check-in QR code |
     | Manage locations | Create and edit in own branch, no delete |
     | Record attendance | Full access in own branch, except **Bulk Entry** |
+    | Children's Check-in | No access. Sees the number of children at a service, never a name |
     | Gifting & Donations | No access |
-    | Delete records | No access, except removing someone from an attendance list |
+    | Delete records | No access, except their own care notes and removing someone from an attendance list |
   </Accordion>
 
   <Accordion title="Treasurer">
@@ -241,6 +262,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Porter access | No access |
     | Two-step verification and devices | Own account only |
     | Member QR codes | No access |
+    | Print QR codes | No access |
     | Wallet pass | No access |
     | Add several people at once to a household or ministry | No access |
     | Rhema | No access |
@@ -252,6 +274,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Manage events | No access |
     | Manage locations | No access |
     | Record attendance | No access |
+    | Children's Check-in | No access |
     | Gifting & Donations | Log, edit and delete entries in own branch. Cannot restore deleted entries or manage gifting categories |
     | Gifting reports | Own branch |
     | Delete records | No access outside finance permissions |
@@ -266,19 +289,28 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Porter access | No access |
     | Two-step verification and devices | Own account only |
     | Member QR codes | Show the code of any member in own branch. Cannot email codes |
+    | Print QR codes | No access |
     | Wallet pass | No access |
     | Add several people at once to a household or ministry | No access |
     | Rhema | No access |
-    | Manage members | View, edit and delete in own branch; cannot add members |
+    | Manage members | View and edit in own branch; cannot add, delete or export members |
     | Manage visitors | No access to the **Visitors** page |
-    | Care cases | All three Care tabs in own branch; cannot add visitors to Visitor care by hand |
+    | Care cases | All three Care tabs in own branch; cannot add visitors to Visitor care by hand or use **Empty list** |
     | Absence rules and Care settings | No access |
     | Manage update campaigns | No access |
     | Manage events | No access |
     | Manage locations | No access |
     | Record attendance | No access |
+    | Children's Check-in | No access |
     | Gifting & Donations | No access |
-    | Delete records | Members in own branch |
+    | Delete records | No access, except their own care notes |
+  </Accordion>
+  <Accordion title="Children's Team">
+    | Capability | Access |
+    | --- | --- |
+    | Children's Check-in | Check-in screen in own branch only. Cannot see past services, records on hold or the screen code |
+    | Two-step verification and devices | Own account only |
+    | Everything else | No access |
   </Accordion>
 </AccordionGroup>
 
@@ -299,11 +331,11 @@ Porter is the part of Bethel ChMS for church workers and volunteers, used on a p
 - **Porter · Worker**
 - **Porter · Admin**
 
-Porter access works differently from the six roles above:
+Porter access works differently from the seven roles above:
 
 - **It sits on the person's member record**, not on a Bethel ChMS role. Anyone can have it: a volunteer with no Bethel ChMS role at all, or a Bethel ChMS user of any role. On the **Users** page, people with Porter but no Bethel ChMS role show **No ChMS role** and **Porter only**.
 - **It covers the whole organisation**, not one branch. A Porter admin works across every branch, whatever their Bethel ChMS role. For example, a Branch Admin who is also a Porter admin can set up check-in and manage equipment for all branches in Porter.
-- **Only Org Owners and Org Admins can give, change or remove it**, and only once Porter is switched on for your church. Branch Admins can see who has Porter on the **Users** page, but cannot change it.
+- **Only Org Owners and Org Admins can give, change or remove it**, and only once Porter is switched on for your church. Branch Admins can see who in their own branch has Porter on the **Users** page, but cannot change it.
 
 | What they can do in Porter | Worker | Admin |
 | --- | --- | --- |
@@ -331,15 +363,18 @@ Not every role can invite every other role. Here's how the invitation chain work
 
 | Your role | You can invite |
 | --- | --- |
-| Org Owner | Org Admin, Branch Admin, Editor, Treasurer or Care Manager |
-| Org Admin | Org Admin, Branch Admin, Editor, Treasurer or Care Manager |
-| Branch Admin | Branch Admin or Editor in your own branch only |
+| Org Owner | Org Admin, Branch Admin, Editor, Treasurer, Care Manager or Children's Team |
+| Org Admin | Org Admin, Branch Admin, Editor, Treasurer, Care Manager or Children's Team |
+| Branch Admin | Editor or Children's Team, in your own branch only |
 | Editor | No one |
 | Treasurer | No one |
 | Care Manager | No one |
+| Children's Team | No one |
+
+Anyone can be given the **Children's Team** role only while [Children's Check-in](/guides/childrens-check-in) is on.
 
 <Note>
-Branch Admins can only invite people into their own branch. They cannot invite **Org Admin**, **Treasurer** or **Care Manager** users, and they cannot give Porter access. Nobody can invite someone as **Org Owner**. Use [ownership transfer](#transferring-ownership) instead.
+Branch Admins can only invite people into their own branch. They cannot invite **Org Admin**, **Branch Admin**, **Treasurer** or **Care Manager** users, and they cannot give Porter access. Nobody can invite someone as **Org Owner**. Use [ownership transfer](#transferring-ownership) instead.
 </Note>
 
 To send an invitation, see [User management](/guides/user-management).
@@ -388,8 +423,10 @@ Ownership transfer is immediate and cannot be undone by you. The new owner would
 - [User management](/guides/user-management)
 - [Two-step verification and devices](/guides/account-security)
 - [Member QR codes](/guides/member-qr-codes)
+- [Print QR codes](/guides/print-qr-codes)
 - [Invite your team](/getting-started/invite-users)
 - [Care](/guides/care)
+- [Children's Check-in](/guides/childrens-check-in)
 - [Porter](/guides/porter)
 - [Rhema](/guides/rhema)
 - [Organisation settings](/guides/organisation-settings)

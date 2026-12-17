@@ -63,6 +63,7 @@ A few actions have their own rules:
 
 - Adding a visitor to Visitor care by hand: Org Owner, Org Admin, Branch Admin and Editor. Care Managers cannot.
 - Confidential pastoral cases can only be seen by the person assigned, the person who opened the case, and Org Owners and Org Admins. See [Confidential cases](#confidential-cases).
+- [Emptying the Member care list](#empty-the-list): Org Owner, Org Admin and Branch Admin. Editors and Care Managers cannot.
 - See [The Care Manager role](#the-care-manager-role) for everything a Care Manager can and cannot do.
 
 ## How cases work
@@ -274,7 +275,7 @@ Setting a member inactive does not delete them, but it cannot be undone automati
 **Empty list** closes every open Member care case in the branch as **No concern** in one go. You might use it after setting up a new rule that flagged more people than you expected.
 
 <Info>
-**Who can do this:** Org Owner, Org Admin, Branch Admin, Editor, Care Manager.
+**Who can do this:** Org Owner, Org Admin, Branch Admin. Editors and Care Managers don't see the **⋯** menu at the top of the page, and work through the list case by case.
 </Info>
 
 1. On the **Member care** tab, click **⋯** at the top of the page.
@@ -712,18 +713,18 @@ Org Owners and Org Admins can see each clean-up as **Care retention** in **Execu
 
 ## The Care Manager role
 
-A **Care Manager** is a branch-level role for people who follow up cases but do not need the rest of Bethel ChMS, such as a pastoral care volunteer. Care Managers see only **Members** and **Care** in the sidebar, and Care opens on **Member care** when they sign in. Any other page takes them back to Member care.
+A **Care Manager** is a branch-level role for people who follow up cases but do not need the rest of Bethel ChMS, such as a pastoral care volunteer. Care Managers see only **Members** and **Care** in the sidebar, and Care opens on **Member care** when they sign in. Any other page, apart from **What's New** and their own **Sign-in and security** page, takes them back to Member care.
 
 In their own branch, a Care Manager can:
 
 - open all three Care tabs and work cases: change the status, assignee and due date, and add notes,
 - edit and delete their own notes,
-- set members inactive and use **Empty list**,
+- set members inactive,
 - open pastoral cases with **New case** or **Add a care case**,
 - convert a visitor to a member from their Visitor care case,
-- view, edit and delete members, including the member profile **Care** tab, and
+- view and edit members, including the member profile **Care** tab, and
 - be assigned cases.
 
-A Care Manager cannot add members, open the Visitors page, add a visitor to Visitor care by hand, set up absence rules or open Care settings.
+A Care Manager cannot add, delete or export members, use **Empty list**, open the Visitors page, add a visitor to Visitor care by hand, set up absence rules or open Care settings.
 
 Only Org Owners and Org Admins can give someone the Care Manager role, when inviting them or by editing an existing user, and they must choose a branch. See [User management](/guides/user-management) and [Roles and permissions](/guides/roles-and-permissions).

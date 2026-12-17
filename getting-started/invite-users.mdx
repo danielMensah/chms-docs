@@ -7,7 +7,7 @@ description: "Invite pastors, branch admins, finance users, care teams, and edit
 Now that your church is set up, invite the people who'll help manage it. A **user** is someone on your team who signs in to Bethel ChMS. Each user has a **role** that controls what they can see and do.
 
 <Info>
-**Who can do this:** Org Owner, Org Admin, Branch Admin. Branch Admins can only invite Branch Admins and Editors to their own branch.
+**Who can do this:** Org Owner, Org Admin, Branch Admin. Branch Admins can only invite Editors and Children's Team users, to their own branch.
 </Info>
 
 ## Send an invitation
@@ -16,7 +16,7 @@ Now that your church is set up, invite the people who'll help manage it. A **use
   <Step title="Open the Users page">
     In the sidebar, open **Organisation** and click **Users**. On a tablet held portrait, or a phone, open **More** and tap **Users** under **Organisation**.
 
-    The **Users** page lists everyone who can sign in to your organisation, along with anyone you've invited.
+    The **Users** page lists everyone who can sign in to your organisation, along with anyone you've invited. If you're a Branch Admin, it lists the people in your own branch.
   </Step>
 
   <Step title="Open the Add user form">
@@ -28,14 +28,14 @@ Now that your church is set up, invite the people who'll help manage it. A **use
     | --- | --- | --- |
     | **Email** | Yes | The email address the invitation is sent to. They'll sign in with this address. |
     | **Name** | Yes | The person's name as it appears in Bethel ChMS. |
-    | **Role** | Yes | **Org Owners** and **Org Admins** can choose **Org Admin**, **Branch Admin**, **Editor**, **Treasurer**, or **Care Manager**. **Branch Admins** can choose **Branch Admin** or **Editor**. |
-    | **Branch** | Sometimes | Appears when you choose **Branch Admin**, **Editor**, **Treasurer**, or **Care Manager**, and is required for those roles. If you're a **Branch Admin**, it's set to your own branch and you can't change it. **Org Admins** work across every branch, so they don't need one. |
+    | **Role** | Yes | **Org Owners** and **Org Admins** can choose **Org Admin**, **Branch Admin**, **Editor**, **Treasurer**, or **Care Manager**, and **Children's Team** while [Children's Check-in](/guides/childrens-check-in) is on. **Branch Admins** can choose **Editor**, and **Children's Team** while Children's Check-in is on. |
+    | **Branch** | Sometimes | Appears when you choose **Branch Admin**, **Editor**, **Treasurer**, **Care Manager**, or **Children's Team**, and is required for those roles. If you're a **Branch Admin**, it's set to your own branch and you can't change it. **Org Admins** work across every branch, so they don't need one. |
 
     <Frame caption="When Porter is switched on, Org Owners and Org Admins also see the Apps choice. Leave Bethel ChMS selected unless the person needs Porter.">
       <img src="/images/getting-started/invite-add-user-sheet.png" alt="The Add user panel in Bethel ChMS, with an email address entered, Bethel ChMS chosen under Apps, the name Ruth Appiah, Care Manager chosen as the role with its note about access, London Central chosen as the branch, and the Cancel and Create user buttons" width="480" />
     </Frame>
 
-    When you choose **Treasurer** or **Care Manager**, a short note under **Role** reminds you what that role can access.
+    When you choose **Treasurer**, **Care Manager**, or **Children's Team**, a short note under **Role** reminds you what that role can access.
   </Step>
 
   <Step title="Create the user">
@@ -51,16 +51,17 @@ Not sure which role to pick? Here's a quick summary:
 - **Branch Admin:** Manages members, attendance, and events for one branch. Ideal for local pastors or office managers.
 - **Editor:** Can add and update records within a branch, but can't change settings or invite others.
 - **Treasurer:** Works only in **Gifting & Donations** for one branch, with no access to members, events, or other branch data.
-- **Care Manager:** Works only in **Care** and **Members** for one branch. They follow up people who need care, and can view, edit, and delete members in their branch, but can't set up the rules that spot absences or open any other pages.
+- **Care Manager:** Works only in **Care** and **Members** for one branch. They follow up people who need care, and can view and edit members in their branch, but can't add, delete, or export members, set up the rules that spot absences, or open any other pages.
+- **Children's Team:** Opens only the Children's Check-in screen for one branch. For volunteers who look after children during a service. You see this role only while Children's Check-in is on. See [Children's Check-in](/guides/childrens-check-in).
 
 For a full breakdown of what each role can do, see [Roles and permissions](/guides/roles-and-permissions).
 
 <Info>
 **Who can invite whom:**
-- **Org Owner** can invite **Org Admin**, **Branch Admin**, **Editor**, **Treasurer**, and **Care Manager**.
-- **Org Admin** can invite **Org Admin**, **Branch Admin**, **Editor**, **Treasurer**, and **Care Manager**.
-- **Branch Admin** can invite **Branch Admin** and **Editor** within their own branch.
-- **Editor**, **Treasurer**, and **Care Manager** can't invite anyone.
+- **Org Owner** can invite **Org Admin**, **Branch Admin**, **Editor**, **Treasurer**, **Care Manager**, and **Children's Team**.
+- **Org Admin** can invite **Org Admin**, **Branch Admin**, **Editor**, **Treasurer**, **Care Manager**, and **Children's Team**.
+- **Branch Admin** can invite **Editor** and **Children's Team** within their own branch.
+- **Editor**, **Treasurer**, **Care Manager**, and **Children's Team** can't invite anyone.
 </Info>
 
 ## Give Porter access
@@ -91,7 +92,7 @@ To accept, they:
 3. Tick **I agree to the Terms and Conditions and Privacy Policy**.
 4. Click **Set Password & Continue**.
 
-They're then signed in. Anyone with a Bethel ChMS role is asked to **Set up two-step verification** first, using an authenticator app on their phone. See [Two-step verification and devices](/guides/account-security#set-up-two-step-verification). Then they're taken to their starting page: the **Dashboard** for most roles, **Gifting & Donations** for a Treasurer, **Care** for a Care Manager, or Porter for someone with Porter access only. Next time, they sign in at [app.bethelchms.com](https://app.bethelchms.com). See [Sign in and reset your password](/getting-started/sign-in).
+They're then signed in. Anyone with a Bethel ChMS role is asked to **Set up two-step verification** first, using an authenticator app on their phone. See [Two-step verification and devices](/guides/account-security#set-up-two-step-verification). Then they're taken to their starting page: the **Dashboard** for most roles, **Gifting & Donations** for a Treasurer, **Care** for a Care Manager, the **Children's Check-in** screen for the Children's Team, or Porter for someone with Porter access only. Next time, they sign in at [app.bethelchms.com](https://app.bethelchms.com). See [Sign in and reset your password](/getting-started/sign-in).
 
 If you gave someone access to both apps and their Porter access couldn't be added when they accepted, the page tells them, and they can continue into Bethel ChMS. Add their Porter access again from the **Users** page, using **Edit** on their row.
 
@@ -104,13 +105,13 @@ To send a new link:
 1. On the **Users** page, click **Invites**.
 2. Find the person and click **Resend**.
 
-Resending sends a fresh email with a new link. If you're a **Branch Admin**, you can resend invitations only to people in your own branch.
+Resending sends a fresh email with a new link. If you're a **Branch Admin**, you can resend invitations only to Editors and Children's Team users in your own branch.
 
 If the person isn't listed under **Invites**, they've already opened their invitation link, so they don't need a new invitation. If they set a password, they can sign in. If they didn't, or they've forgotten it, they can click **Forgot password?** on the sign-in page to choose one.
 
 ## Manage invitations and users
 
-Use the **Users** page to search for users, filter by role (Org Owners and Org Admins can also filter by branch), and switch between **All**, **Active**, **Invites**, and **Deactivated**. From each user's menu you can edit their details, resend an invitation, or deactivate their access. Branch Admins can edit or deactivate only Branch Admins and Editors in their own branch.
+Use the **Users** page to search for users, filter by role (Org Owners and Org Admins can also filter by branch), and switch between **All**, **Active**, **Invites**, and **Deactivated**. From each user's menu you can edit their details, resend an invitation, or deactivate their access. Branch Admins can edit or deactivate only Editors and Children's Team users in their own branch.
 
 For the full user management workflow, see [User management](/guides/user-management).
 

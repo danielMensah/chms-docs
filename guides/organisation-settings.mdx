@@ -1,6 +1,6 @@
 ---
 title: "Organisation settings"
-description: "Manage your organisation details, plan and billing status, custom fields, currency, Quick Find status, Rhema settings, wallet pass, ownership and deletion in Bethel ChMS."
+description: "Manage your organisation details, plan and billing status, custom fields, currency, Quick Find status, Children's Check-in, Rhema settings, wallet pass, ownership and deletion in Bethel ChMS."
 sidebarTitle: "Organisation settings"
 ---
 
@@ -11,7 +11,7 @@ import { Video } from "/snippets/videos.jsx";
 <Video id="organisation-menu" />
 
 <Info>
-**Who can do this:** Org Owner, Org Admin, Branch Admin and Editor can open the page. What you can change depends on your role (see the table below). Treasurers and Care Managers can't open Organisation Settings.
+**Who can do this:** Org Owner, Org Admin, Branch Admin and Editor can open the page. What you can change depends on your role (see the table below). Treasurers, Care Managers and the Children's Team can't open Organisation Settings.
 </Info>
 
 ## Open Organisation Settings
@@ -28,16 +28,17 @@ The page is made up of cards. Some cards are shown to everyone who can open the 
 | Card | Who sees it | Who can change it |
 | --- | --- | --- |
 | **Organisation Details** | Everyone who can open the page | Org Owner |
-| **Plan & Usage** | Org Owner, Org Admin, Branch Admin, Editor | Nobody (information only) |
-| **Billing** | Org Owner, Org Admin, Branch Admin, Editor | Org Owner |
+| **Plan & Usage** | Org Owner, Org Admin | Nobody (information only) |
+| **Billing** | Org Owner, Org Admin | Org Owner |
 | **Custom Fields** | Everyone who can open the page | Org Owner, Org Admin |
 | **Currency** | Everyone who can open the page | Org Owner |
 | **Quick Find** | Org Owner, Org Admin | Nobody here (changes are made on each branch's page) |
+| **Children's Check-in** | Org Owner, Org Admin | Org Owner, Org Admin |
 | **Rhema** | Org Owner, Org Admin, while Rhema is switched on for your church | Org Owner, Org Admin |
 | **Wallet pass** | Org Owner, Org Admin | Nobody here (changes are made on the [Wallet pass](/guides/wallet-pass) page) |
 | **Ownership & Danger Zone** | Org Owner | Org Owner |
 
-Branch Admins and Editors see the organisation's details, plan, billing status, custom fields and currency so they know how things are set up, but those settings belong to the organisation as a whole, so they are managed centrally.
+Branch Admins and Editors see the organisation's details, custom fields and currency so they know how things are set up, but those settings belong to the organisation as a whole, so they are managed centrally.
 
 ## Organisation details
 
@@ -61,11 +62,15 @@ Your organisation name must be unique in Bethel ChMS. If another organisation al
 
 ## Plan and usage
 
+**Who can see this:** Org Owner, Org Admin
+
 The **Plan & Usage** card shows your current plan, which is labelled **Standard**, and how many branches you're using against your limit, for example **Branches 2 / 3**. **Features** reads **All features included**.
 
 Your number of branches is the only limit on your plan. When you reach it, you can't create or duplicate more branches until the limit is raised. See [Branch management](/guides/branch-management#branch-limit).
 
 ## Billing
+
+**Who can see this:** Org Owner, Org Admin
 
 The **Billing** card shows your subscription status as a badge, such as **Active**, **Past due** or **Suspended**.
 
@@ -75,7 +80,7 @@ The Org Owner also sees:
 - **Renewal** (shown as **Renews** and a date) or, if the subscription has been cancelled, **Cancellation** (shown as **Access ends** and a date).
 - **Manage Billing**, which opens your billing page, where you can update your card and download invoices.
 
-Everyone else sees **Contact your account owner to manage billing.**
+Org Admins see **Contact your account owner to manage billing.** instead.
 
 See [Billing and subscription](/guides/billing-and-subscription) for more about payments and invoices.
 
@@ -268,6 +273,21 @@ The **Quick Find** card gives you a summary of how Quick Find is set up across y
 
 Click a branch in the list to open its page, where you accept the disclosure and turn Quick Find on or off. See [Find by name (Quick Find)](/guides/quick-find) and [Branch management](/guides/branch-management#quick-find).
 
+## Children's Check-in
+
+[Children's Check-in](/guides/childrens-check-in) is a register of the children in your care during a service, and who collects them. It is off until you turn it on, and turning it on covers every branch.
+
+**Who can do this:** Org Owner, Org Admin
+
+On the **Children's Check-in** card you can:
+
+- Read the privacy notes, accept them and click **Turn on**. Before you do, see [Before you start](/guides/childrens-check-in#before-you-start).
+- Choose how long records are kept, under **Keep attendance records for**. A shorter period deletes older records, so the card asks you to confirm first.
+- See who accepted the privacy notes and when, and open them again with **Read privacy notes**.
+- Click **Turn off**. Your records stay, and keep being deleted on schedule.
+
+Each branch chooses how families sign in and out on its own page. See [Branch management](/guides/branch-management#childrens-check-in).
+
 ## Rhema
 
 [Rhema](/guides/rhema) lets you ask about your church's records in your own words. The **Rhema** card appears, with an **On** badge, only while the Bethel ChMS team has switched Rhema on for your church.
@@ -356,5 +376,6 @@ Deleted organisation data can be recovered within 30 days. Contact support at he
 - [Branch management](/guides/branch-management)
 - [Billing and subscription](/guides/billing-and-subscription)
 - [Find by name (Quick Find)](/guides/quick-find)
+- [Children's Check-in](/guides/childrens-check-in)
 - [Rhema](/guides/rhema)
 - [Member QR codes](/guides/member-qr-codes)
