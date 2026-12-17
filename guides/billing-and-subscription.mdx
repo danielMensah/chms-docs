@@ -98,7 +98,7 @@ In Stripe's billing portal you can:
 
 - Update your card.
 - View and download invoices.
-- Cancel the subscription. Cancelling takes effect at the end of the current billing period, and the **Billing** card then shows the date access ends. After that date, the account is paused (see [If your account is paused](#if-your-account-is-paused)).
+- Cancel the subscription. Cancelling takes effect at the end of the current billing period, and the **Billing** card then shows the date access ends. After that date, the account is paused, and you can come back by [starting a new subscription](#start-a-new-subscription-after-cancelling).
 
 When you finish, Stripe brings you back to Organisation Settings.
 
@@ -110,9 +110,9 @@ If your account is billed manually rather than through Stripe, **Manage Billing*
 
 **Who can do this:** Org Owner and Org Admin can create branches. Only the Org Owner can delete a branch.
 
-The number of branches you have sets the amount you pay. When you create a branch, Bethel ChMS adds it to your subscription straight away. When you delete a branch, Bethel ChMS lowers the number of branches you pay for. Stripe adjusts your bill for the part of the current billing period that remains.
+The number of branches you have sets the amount you pay. When you create a branch, Bethel ChMS adds it to your subscription straight away. [Duplicating a branch](/guides/branch-management#duplicate-a-branch) works the same way, and each copy is added to your subscription. When you delete a branch, Bethel ChMS lowers the number of branches you pay for. Stripe adjusts your bill for the part of the current billing period that remains.
 
-If your organisation is on annual billing, Bethel ChMS shows **Confirm branch addition** before it adds the branch. The dialog shows an **Estimated charge** for the new branch for the rest of your annual billing period. Click **Confirm and add branch** to go ahead, or **Cancel** to make no changes.
+If your organisation is on annual billing, Bethel ChMS shows **Confirm branch addition** before it adds the branch. The dialog shows the amount **Added to your next invoice** for the new branch, for the rest of your annual billing period. Nothing is charged at that moment. Click **Confirm and add branch** to go ahead, or **Cancel** to make no changes. When you duplicate a branch, the same amount shows on the wizard's **Review** step.
 
 You can only add branches while your subscription payment is confirmed. If a payment is still being processed, Bethel ChMS says you can't add branches until it's confirmed. If your last payment failed, it says so and shows a **Manage Billing** button, so the Org Owner can update the payment details and try again (see [Recover from a failed payment](#recover-from-a-failed-payment)). If your account is paused, it shows **Go to Billing recovery** instead (see [If your account is paused](#if-your-account-is-paused)).
 
@@ -145,11 +145,11 @@ Other users do not see the banner and can keep working as normal. If your accoun
 
 ## If your account is paused
 
-If billing is not restored, the subscription becomes **Suspended** and the account is paused. While it is paused, the app is paused for **everyone** in your organisation, not just the Org Owner. Everyone who opens Bethel ChMS, whatever their role, is taken to the **Billing** page instead.
+If billing is not restored, or your subscription ends after you cancel it, the subscription becomes **Suspended** and the account is paused. While it is paused, the app is paused for **everyone** in your organisation, not just the Org Owner. Everyone who opens Bethel ChMS, whatever their role, is taken to the **Billing** page instead.
 
 The page shows **Account paused** and the heading **Let's get you back up and running**. It explains that your account is temporarily paused and that updating your billing details restores full access. It has:
 
-- **Manage Billing**, which opens Stripe so the Org Owner can update the card. A note under the buttons explains that when you finish in Stripe, you come back to this page.
+- **Manage Billing**, which opens Stripe so the Org Owner can update the card. A note under the buttons explains that when you finish in Stripe, you come back to this page. If your subscription has ended, the Org Owner sees **Start a new subscription** here instead. See [Start a new subscription after cancelling](#start-a-new-subscription-after-cancelling).
 - **Contact support**, which opens an email to the Bethel ChMS support team.
 - A sign-out icon in the top bar, so you can sign out.
 
@@ -157,7 +157,32 @@ Only the Org Owner can open Stripe from this page. Anyone else who clicks **Mana
 
 If someone opens [Porter](/guides/porter) while the account is paused, they see a separate **Service paused** page instead. It tells them to contact a church administrator and shows no billing controls.
 
+Some automatic emails stop too while the account is paused: campaign reminders, emails about care cases assigned to someone, and the weekly care reminder. Care assignment emails that were waiting are sent once billing is restored.
+
 As soon as billing is restored, everyone can use the app again. If you open the **Billing** page while your subscription is active, it shows **Subscription active** and a **Go to app** button.
+
+### Start a new subscription after cancelling
+
+**Who can do this:** Org Owner.
+
+Once a cancelled subscription has ended, it can't be switched back on, and paying an old invoice doesn't bring the account back. Start a new subscription instead. Your branches, members and records are still there.
+
+<Steps>
+  <Step title="Open the Billing page">
+    Sign in to Bethel ChMS. The **Billing** page opens and says that your subscription has ended, so your account is paused.
+  </Step>
+  <Step title="Choose a billing period">
+    Under **Billing period**, select **Monthly** or **Annual**. The total on this page is the price for one branch. You're billed for each branch you have, so check the full amount in Stripe before you pay.
+  </Step>
+  <Step title="Pay in Stripe">
+    Click **Start a new subscription** and complete payment in Stripe.
+  </Step>
+  <Step title="Wait for your account to open">
+    Stripe brings you back to the **Billing** page, which shows **Payment received, restoring your account…**. This usually takes a few seconds. When it shows **Subscription active**, click **Go to app**.
+  </Step>
+</Steps>
+
+If the page says restoring your account is taking longer than usual, reload it after a minute. If it still says **Account paused**, click **Contact support**. Don't pay a second time.
 
 ## Get help
 

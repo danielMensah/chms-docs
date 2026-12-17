@@ -39,6 +39,7 @@ Prepare a `.csv` file with a header row (the column names) and one row per membe
 | **Address** | Free text. |
 | **Post Code** | Free text. |
 | **Status** | The member's lifecycle status: `newcomer`, `active` or `inactive`. `new` and `n` also mean Newcomer, `member`, `regular` and `a` mean Active, and `lapsed` and `i` mean Inactive. |
+| **Member since** | Only if your church has [live wallet passes](/guides/wallet-pass#live-passes). The date the person became a member, from 1900 to today, written in the same ways as **Date of Birth**. |
 
 If you leave **Status** blank, or do not include it, the member is imported as **Newcomer**. See [Managing members](/guides/managing-members) for what each status means.
 
@@ -87,6 +88,7 @@ Bethel ChMS matches common column names for you, whatever their capitalisation. 
 - **Address:** address, street address, home address
 - **Post Code:** post code, postcode, zip, zip code, postal code
 - **Status:** status, membership status, member status
+- **Member since** (only if your church has live wallet passes): member since, membership date, date joined, joined, join date
 
 The column names used in the template, such as `first_name`, `mobile_number` and `post_code`, are recognised too.
 </Accordion>
@@ -132,14 +134,14 @@ If the dates in your **Date of Birth** column, or in a custom date field, could 
 
 **Validation Preview** shows how each row will be imported. Bethel ChMS tidies values into a standard format, for example turning `m` into `male` or `lapsed` into `inactive`. Values it changed are highlighted in yellow so you can check them.
 
-At the top, three summary cards show how many rows are **Ready to import**, how many are **Duplicates** (these will be skipped) and how many have **Errors** (these block the import).
+At the top, three summary cards show how many rows are **Ready to import**, how many are **Duplicates** (these will be skipped) and how many have **Errors** (these block the import, unless the only problem is a value that is [too long](#values-that-are-too-long)).
 
 Each row carries a badge:
 
 - **OK**: the row is ready to import.
 - **OK · Note**: the row will import, with a note to read. This happens when a row has both a date of birth and an age group: the age group is worked out from the date of birth instead.
 - **Duplicate**: the row will be skipped.
-- **Error**: a value needs fixing.
+- **Error**: a value needs fixing, or is too long.
 
 Use the chips **All rows**, **Errors**, **Duplicates** and **Notes** to show only one kind of row. The preview shows 50 rows at a time. Click **Show 50 more rows** to see the next ones. When fewer than 50 are left, the button shows how many remain.
 
@@ -149,9 +151,23 @@ Use the chips **All rows**, **Errors**, **Duplicates** and **Notes** to show onl
 
 ### Fix errors
 
-You cannot import while any row has an error. Each error is shown on its row, for example a blank first or last name, a gender or status that is not recognised, a date that does not exist, a nationality that is not on the list, an age group that matches none of your age groups, or a **Single Select** value that is not one of the field's options.
+You cannot import while any row has one of these errors. Each error is shown on its row, for example a blank first or last name, a gender or status that is not recognised, a date that does not exist, a nationality that is not on the list, an age group that matches none of your age groups, or a **Single Select** value that is not one of the field's options.
 
 To fix errors, correct your CSV file and click **Upload fixed file**. This takes you back to **Choose file**, so you choose the corrected file and check the column mapping again. If a column was mapped to the wrong field, click **Back to Mapping** instead.
+
+### Values that are too long
+
+A row with a value that is too long is marked **Error** and skipped, but it doesn't stop the rest of the file from importing. The preview tells you how many rows this affects.
+
+| Field | Longest value |
+| --- | --- |
+| **First Name**, **Last Name** | 100 characters each |
+| **Email** | 254 characters |
+| **Mobile Number** | 64 characters |
+| **Address** | 500 characters |
+| **Post Code** | 32 characters |
+
+Shorten the value and choose the file again to include the row, or import without it and add that member by hand.
 
 ### How duplicates are found
 
@@ -169,21 +185,21 @@ After an import, open the **⋯** menu on the **Members** page and choose **Poss
 ## Step 4: Import and finish
 
 <Note>
-Each new member who has an email address is sent an email with their personal check-in QR code, just as when you add a member by hand. Check the email addresses in your file before you import.
+Each new member who has an email address is sent an email with their personal check-in QR code, just as when you add a member by hand. Check the email addresses in your file before you import. The emails go out in the background after the import, so a large file can take several minutes. You don't need to keep the page open for them. Org Owners and Org Admins can check how they went under [Past sends](/guides/member-qr-codes#past-sends), where they're listed as **Welcome emails after import**.
 </Note>
 
 <Steps>
   <Step title="Start the import">
-    At the bottom of the **Validation Preview**, click **Import** followed by the number of members, for example **Import 120 Members**. The button is available once there are no errors and at least one row is ready.
+    At the bottom of the **Validation Preview**, click **Import** followed by the number of members, for example **Import 120 Members**. The button is available once there are no errors left to fix and at least one row is ready.
   </Step>
   <Step title="Confirm">
-    Bethel ChMS tells you how many new members will be added to the branch and how many duplicate rows will be skipped. Click **Import**.
+    Bethel ChMS tells you how many new members will be added to the branch and how many rows will be skipped, as duplicates or because a value is too long. Click **Import**.
   </Step>
 </Steps>
 
 The wizard moves to **Done** while Bethel ChMS imports the members.
 
-When the import finishes, you see **Import Complete** with the number of members imported and any duplicates skipped. Click **View Members** to see them in the member list, or **Import Another File** to start again.
+When the import finishes, you see **Import Complete** with the number of members imported and any rows skipped. Click **View Members** to see them in the member list, or **Import Another File** to start again.
 
 If something goes wrong, you see **Import Failed**. No records are imported, so you never end up with half an import. The page shows the reason and, where available, a **Reference** you can quote to support at hello@bethelware.app. Click **Try Again** to start over.
 

@@ -92,6 +92,8 @@ The **Merge members** panel then takes you through two steps: **Choose and resol
   <Step title="Resolve the fields">
     Under **Resolve fields**, each of **Email**, **Mobile**, **Address**, **Date of birth** and **Nationality** shows either **Same on both**, or a choice between **Keep** (the value on the record you are keeping) and **Adopt** (the value from the other record). Where the record you are keeping has a blank field and the other has a value, **Adopt** is already chosen for you. The heading shows how many fields you are adopting.
 
+    If the record you are keeping has an app sign-in, its **Email** shows **Keeping** and can't be replaced, because it's the email they sign in with. An Org Owner or Org Admin can [change it](/guides/managing-members#change-a-members-sign-in-email) after the merge.
+
     <Frame>
       <img src="/images/guides/duplicates-merge-choose-and-resolve.png" alt="The Merge members panel on the Choose and resolve step, with the record to keep selected, and Email, Mobile, Address, Date of birth and Nationality each showing Keep, Adopt or Same on both" width="480" />
     </Frame>
@@ -117,7 +119,7 @@ When you merge, the record you didn't keep is removed and its history moves onto
 | **Attendance** | Check-ins move to the kept record. Where both people were checked in to the same occurrence of an event (for example, the same Sunday's service), the removed record's check-in for that occurrence is deleted, so the kept record isn't counted twice. |
 | **Groups, ministries and notes** | Group membership, ministry assignments and notes move to the kept record. If both people were in the same group or ministry, the kept record's membership stays and the other one is closed. |
 | **Tags** | Tags from both records are kept. |
-| **Care** | Care cases move to the kept record. If both people had an open case of the same type, the two become one open case with the notes from both. |
+| **Care** | Care cases move to the kept record. If both people had an open case of the same type, the two become one open case with the notes from both. A confidential case is never combined with an ordinary one. See [Care](/guides/care#when-you-merge-duplicate-members). |
 | **Porter** | Porter check-ins, equipment loans and fault reports move to the kept record. Where both people checked in to the same occurrence of an event through Porter, the removed record's check-in for that occurrence is deleted. Pending Porter invitations for the removed record are cancelled. The kept record keeps its own Porter access level, or takes the other record's if it has none. |
 | **QR code** | Both codes work. The QR code in the removed record's emails now checks in the kept record at the kiosk and with **Scan QR**, and so does the kept record's own code. A wallet card added from the removed record doesn't carry over, so the person adds the kept record's card instead. See [Old codes after a merge or conversion](/guides/member-qr-codes#old-codes-after-a-merge-or-conversion). |
 | **Sign-in** | The kept record keeps its sign-in. The removed record's sign-in is deleted. |
@@ -136,7 +138,7 @@ The kept record stays in its own household. If the removed record was the head o
 Bethel ChMS stops a merge in these cases. The message appears inside the **Merge members** panel, and nothing is changed.
 
 - **The records are in different branches.** Only members in the same branch can be merged. Branch Admins can only merge members in their own branch.
-- **Both people have an open confidential care case of the same type, held by different staff.** Org Owners and Org Admins see a message asking them to resolve one of the cases before merging. Branch Admins see "These records can't be merged yet. Ask an organisation admin to merge them." This protects confidential cases, which only certain people can see. See [Care](/guides/care).
+- **You're a Branch Admin and the record being removed has Porter access or a pending Porter invitation.** Only Org Owners and Org Admins manage Porter access. You see "The record being removed has Porter access. Ask an organisation admin to merge these records, or keep that record instead."
 - **The record being removed is someone's staff login.** A record linked to a Bethel ChMS user account can't be merged away. Choose that record as the one to keep instead.
 - **Both records have an app sign-in.** Only one sign-in can be kept, so the merge can't go ahead. Contact support at hello@bethelware.app for help.
 

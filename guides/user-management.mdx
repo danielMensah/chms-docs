@@ -94,6 +94,8 @@ When you choose **Treasurer** or **Care Manager**, the form shows a short remind
 
 If the email is already in use, you'll see a message such as "A user with this email already exists" or "This user already exists in the organisation". To give Porter to someone who already uses Bethel ChMS, [edit their user](#edit-a-user) instead of adding them again.
 
+If the message says the email has an unfinished sign-up, someone started creating an account with that address and never confirmed it. Nothing is sent. If there's a pending Porter invitation to the address, [cancel it](#cancel-a-porter-invitation). Otherwise contact support at hello@bethelware.app to have the unfinished sign-up removed, then add the user again.
+
 For what the invited person sees, see [Invite your team](/getting-started/invite-users).
 
 ## Manage invitations
@@ -108,7 +110,7 @@ Do one of the following:
 - In the main list, click **⋯** on a pending user and choose **Resend invitation**.
 - On the user's page, click **⋮** and choose **Resend invitation**.
 
-Bethel ChMS sends a fresh email with a new link and confirms with "Invitation resent to" followed by their email address. An expired Porter invitation needs to be resent before it can be accepted.
+Bethel ChMS sends a fresh email with a new link to the address they were invited with, and confirms with "Invitation resent to" followed by that address. An expired Porter invitation needs to be resent before it can be accepted.
 
 Invitation links expire after a while. A Bethel ChMS invitation keeps showing **Invite pending** even after its link has expired, so if someone tells you their link no longer works, resend it.
 
@@ -151,7 +153,7 @@ For what Porter users can do, see [Porter access levels](/guides/roles-and-permi
     Click **⋯** on an active user's row and choose **Edit**. Or open the user's page and click **Edit** (a pencil icon on a phone), or click **⋮** and choose **Edit role, branch and apps**.
   </Step>
   <Step title="Make your changes">
-    In the **Edit user** sheet, update their **Name**, **Role** or **Branch**. Org Owners and Org Admins also see **Apps** when Porter is switched on.
+    In the **Edit user** sheet, update their **Name** (at least 2 characters), **Role** or **Branch**. Org Owners and Org Admins also see **Apps** when Porter is switched on.
   </Step>
   <Step title="Save">
     Click **Save changes**. Bethel ChMS confirms with "User updated successfully".
@@ -168,7 +170,7 @@ The following restrictions apply:
 - **Branch Admin**, **Editor**, **Treasurer** and **Care Manager** users must each belong to one branch.
 - Under **Apps**, **Bethel ChMS** is always ticked for a Bethel ChMS user. To remove their Bethel ChMS access, [deactivate them](#deactivate-or-reactivate-a-user).
 
-For when a role change reaches the person, see [How role changes take effect](/guides/roles-and-permissions#how-role-changes-take-effect).
+Changing someone's role or branch signs them out on every device, so let them know. See [How role changes take effect](/guides/roles-and-permissions#how-role-changes-take-effect).
 
 ## Deactivate or reactivate a user
 
@@ -194,7 +196,7 @@ To restore access, click the **Deactivated** chip, click **⋯** on the user (or
 Everyone who uses Bethel ChMS signs in with a password and a 6-digit code from an authenticator app on their phone. When someone in your church needs help with their sign-in, click **⋯** on their row, or **⋮** on their user page, and choose:
 
 - **Reset two-step verification** when they've lost their phone. They're signed out everywhere and set up two-step verification again at their next sign-in.
-- **Sign out all devices** when they've left a church phone or computer signed in, or lost a device. Their access doesn't change, and they can sign in again with their password.
+- **Sign out all devices** when they've left a church phone or computer signed in, or lost a device. Their access doesn't change, and they can sign in again with their password. Any Porter rota calendar links they made stop working.
 
 Both ask for the 6-digit code from **your own** authenticator app before they run. Neither is available on your own row or the Org Owner's. For the full steps, see [Reset someone's two-step verification](/guides/account-security#reset-someones-two-step-verification) and [Sign someone out of all devices](/guides/account-security#sign-someone-out-of-all-devices).
 

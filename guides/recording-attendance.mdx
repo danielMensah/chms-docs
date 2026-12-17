@@ -141,9 +141,9 @@ The registration form asks for:
 - **Gender** (optional): **Male**, **Female**, **Other** or **Prefer not to say**
 - Any visitor custom fields your organisation has set up
 
-They tap **Register & Check In** to create their visitor record and check in at the same time. If the email or mobile number is already on file, they're asked to check in instead.
+They tap **Register & Check In** to create their visitor record and check in at the same time. If the email or mobile number is already on file, they're asked to check in instead. If they send the same form twice, they're checked in once and only one visitor record is made.
 
-Visitors who register with an email address are emailed straight away with a welcome message and their personal check-in QR code. They can scan that code at a kiosk next time. See [Visitors](/guides/visitors) for what happens to visitor records afterwards.
+Visitors who register with an email address are emailed straight away with a welcome message and their personal check-in QR code. They can scan that code at a kiosk next time. There's a daily limit on these emails, so if a lot of new visitors register on the same day, some may not get one. They're still registered and checked in. See [Visitors](/guides/visitors) for what happens to visitor records afterwards.
 
 <Tip>
 The phone check-in page doesn't scan QR codes or search by name. Those options are only on a [kiosk](/guides/kiosk-mode). The page reminds people that anyone on the welcome team can check them in at the door.
@@ -199,6 +199,8 @@ When you check in a member who belongs to a household, Bethel ChMS asks whether 
 
 - Click **Check in selected** to check in everyone ticked.
 - Click **Not now** to carry on without them.
+
+If someone can't be recorded, a message names them, for example "Couldn't record: Ama Owusu. Try again." Everyone else ticked is checked in.
 
 ### Add a first-time visitor while taking attendance
 
@@ -261,7 +263,9 @@ The list shows all of the branch's newcomer and active members, however many the
 
 You can check in up to 1,000 people in one go. If you select more, Bethel ChMS asks you to search to narrow the list and submit again.
 
-Members who are already checked in can't be ticked and are marked "Already checked in". When you finish, Bethel ChMS tells you how many members were checked in and how many were skipped because they were already recorded.
+Members who are already checked in can't be ticked and are marked "Already checked in". When you finish, Bethel ChMS tells you how many members were checked in, how many were already recorded and how many are no longer in this branch.
+
+If some people can't be recorded, the dialog stays open with a message naming them, for example "Couldn't record: Ama Owusu. Try again." They stay ticked, so click **Check In** again. Everyone else is already in.
 
 ### Correct or remove a record
 
@@ -341,7 +345,7 @@ Sort by **Attendance Date**, **Event**, **Attendee** or **Capture Method** in **
 
 Click **Export CSV** to download the records that match your current filters as a spreadsheet file.
 
-You can also see one member's attendance on their member page, on the **Attendance History** tab.
+You can also see one member's attendance on their member page, on the **Attendance History** tab. To list members by the services they came to, for example everyone who attended three times last month, Org Owners, Org Admins and Branch Admins can use the **Member Directory** report. See [Find members by attendance](/guides/reports#find-members-by-attendance).
 
 ## Find members who have stopped attending
 

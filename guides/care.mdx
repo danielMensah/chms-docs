@@ -534,7 +534,7 @@ Org Owners and Org Admins can rename these, add your own, change their order, ch
   </Step>
 </Steps>
 
-A person can have only one open case of each type. If they already have one, Bethel ChMS offers **Open the case** so you can add to it instead. If the existing case is confidential and you cannot see it, you are asked to check with an Org Admin.
+A person can have only one open case of each type, not counting confidential cases. If they already have one, Bethel ChMS offers **Open the case** so you can add to it instead. If that case is in a branch you cannot see, you are asked to check with an Org Admin. [Confidential cases](#confidential-cases) are separate: you can open one even when there is another open case of the same type. If someone opens an ordinary case, nothing tells them that a confidential one exists.
 
 ### Work the Pastoral care tab
 
@@ -569,6 +569,13 @@ Emails never name the person or the type of a confidential case. They show only 
     Only the person assigned, the person who opened the case, or an Org Owner or Org Admin can change the **Confidential** switch on a case. Everyone else sees a line explaining who can change it.
 
     Turning it off asks you to confirm in **Turn off Confidential?**, because everyone with Care access in the branch will then see the case and its notes. Click **Turn off** to go ahead.
+
+    If the person has another open case of the same type that isn't confidential, you can't turn **Confidential** off. Close one of the two cases first.
+  </Accordion>
+  <Accordion title="See who switched Confidential">
+    **Who can do this:** Org Owner.
+
+    When **Confidential** has been switched on or off after a case was opened, the Org Owner sees a short history under the switch, newest first, for example "Marked confidential by Jane Doe · 3 Nov 2026" or "Confidential turned off by Jane Doe · 4 Nov 2026". Nobody else sees this history.
   </Accordion>
   <Accordion title="Hand over a confidential case">
     When you change who a confidential case is assigned to, and that changes who can see it, Bethel ChMS asks you to confirm in **Hand over this confidential case?** (or **Unassign this confidential case?**). The message explains that the new person will see the case and its notes, and that the previous person will not see it any more unless they opened it or are an Org Owner or Org Admin.
@@ -692,7 +699,7 @@ The values come from each visitor's latest Visitor care case. Pastoral cases nev
 
 When you merge two member records, their care cases and notes move to the record you keep. If both records have an open case of the same kind, they become one case.
 
-Bethel ChMS will not merge two records that both have an open confidential case of the same type held by different people. Close one of the cases first. See [Duplicates and merging](/guides/duplicates-and-merging).
+Confidential cases stay separate from ordinary ones, so private notes never move into a case more people can see. Two open confidential cases of the same type become one only when the same people opened and hold them. Otherwise, both stay open on the record you keep. See [Duplicates and merging](/guides/duplicates-and-merging).
 
 ## How long care records are kept
 

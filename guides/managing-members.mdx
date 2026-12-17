@@ -79,7 +79,7 @@ The line above the list shows what you are looking at, for example "48 of 120 me
 
 The list shows 50 members per page by default. Use **Rows per page** to show 25, 50 or 100, and **Previous** and **Next** to move between pages. Changing a filter or the sort order takes you back to the first page.
 
-The member list holds up to 5,000 members from the branch. Search, filters, counts and **Export CSV** work across all of them, not only the page you're on. If a branch has more than 5,000 members, a notice above the list gives the branch's full count and explains that search, filters, counts, **Select all** and **Export CSV** only cover the first 5,000.
+Search, filters, counts and **Export CSV** work across every member in the branch, not only the page you're on.
 
 ## Add a member
 
@@ -93,7 +93,7 @@ The member list holds up to 5,000 members from the branch. Search, filters, coun
     Click **Add Member** in the top bar. On a phone, tap the **Add Member** button that floats above the tab bar.
   </Step>
   <Step title="Fill in the member's details">
-    **First Name** and **Last Name** are required. You can also fill in **Date of Birth**, **Age Group**, **Gender**, **Nationality**, **Email**, **Mobile Number**, **Address**, **Post Code**, **Tags**, and any member custom fields your church has set up. Required custom fields are marked with an asterisk.
+    **First Name** and **Last Name** are required. You can also fill in **Date of Birth**, **Age Group**, **Gender**, **Nationality**, **Email**, **Mobile Number**, **Address**, **Post Code**, **Tags**, and any member custom fields your church has set up. Required custom fields are marked with an asterisk. If your church has live wallet passes, there is also an optional **Member since** date. See [Member since](#member-since).
   </Step>
   <Step title="Save the member">
     Click **Create Member**. You see "Member created", and the new member starts with the **Newcomer** status. If you entered an email address, Bethel ChMS emails the member their personal check-in QR code. See [Member QR codes](/guides/member-qr-codes).
@@ -116,6 +116,10 @@ Age groups help you filter the member list and report on demographics. Your orga
 
 - If you leave **Date of Birth** empty, you can choose an **Age Group** yourself. This is useful when someone prefers not to share their date of birth.
 - Once you enter a **Date of Birth**, Bethel ChMS works out the age group for you. The **Age Group** field locks and shows "Derived from date of birth". Any age group you chose by hand is replaced.
+
+### Member since
+
+If your church has live wallet passes, member records have an optional **Member since** date for when the person became a member. Their wallet pass shows the year. The date can be from 1900 to today, and Bethel ChMS never fills it in for you. It is also shown on the member's **Details** tab. See [Branch and member since](/guides/wallet-pass#branch-and-member-since).
 
 ### Tags on member records
 
@@ -261,14 +265,45 @@ If a member has been given access to Porter, the **Details** tab shows an **App 
     On the member page, click **Edit** in the top bar, or tap the pencil on a phone. On tablets and computers, you can also open the **⋯** menu on the member's row in the list and choose **Edit**.
   </Step>
   <Step title="Update the details">
-    The **Edit member** panel has the same fields as **Add Member**, plus **Status**, where you choose **Newcomer**, **Active** or **Inactive**. If you change the email address or mobile number, the duplicate check runs again.
+    The **Edit member** panel has the same fields as **Add Member**, plus **Status**, where you choose **Newcomer**, **Active** or **Inactive**. If you change the email address or mobile number, the duplicate check runs again. You can't edit **Email** here when the member has an app sign-in. See [Change a member's sign-in email](#change-a-members-sign-in-email).
   </Step>
   <Step title="Save your changes">
     Click **Save Changes**. You see "Member updated", and the panel switches to a read-only view. Click **Edit details** if you need to change something else.
   </Step>
 </Steps>
 
-Clicking a member in a dashboard widget or a report opens the same **Edit member** panel, so you can update them without leaving the page.
+### The member panel
+
+Clicking a member in a dashboard widget or a report opens the same panel, so you can check or update them without leaving the page. From a report, the panel opens ready to edit. From a dashboard widget, it opens read-only, so click **Edit details** to make changes.
+
+The panel has two tabs. They also appear when you choose **Edit** from a member's **⋯** menu in the list:
+
+- **Details**: the member's details, which you can edit.
+- **Attendance**: which services they attended and missed, with the same dates and event chips as [The Attendance History tab](#the-attendance-history-tab). You can look but not change anything here. To check the member in or remove a check-in, click **Open full profile** and use the **Attendance History** tab.
+
+### Change a member's sign-in email
+
+**Who can do this:** Org Owner, Org Admin
+
+When a member **Has app sign-in**, for example for [Porter](/guides/porter), the email on their record is the one they sign in with. It can't be changed in the **Edit member** panel. Instead, you ask for the change, and it only happens once both the current address and the new one have confirmed it.
+
+<Steps>
+  <Step title="Open the change">
+    On the member's page, click **Change sign-in email** under the quick actions. The **Edit member** panel has the same link under **Email**.
+  </Step>
+  <Step title="Enter the new address">
+    Enter the **New sign-in email** and the 6-digit code from **your own** authenticator app, then click **Send confirmation emails**.
+  </Step>
+  <Step title="Wait for both addresses to confirm">
+    Bethel ChMS emails both addresses. Each email has a link that works for 24 hours, and the person clicks **Confirm** on the page it opens. Until then, the member's page shows which address has confirmed and which is still waiting.
+  </Step>
+</Steps>
+
+Once both have confirmed, the email on the member's record changes too, they're signed out on every device, and they sign in with the new address from then on. Both addresses get an email to say it has changed.
+
+To stop a change that is still waiting, click **Cancel change** on the member's page. The person can also cancel it from the email sent to their current address.
+
+You can't change the sign-in email of the Org Owner this way, unless you are the Org Owner. If someone hasn't accepted their invitation yet, cancel it and invite the right address instead. If they can no longer open their current email, contact support at hello@bethelware.app.
 
 ## Lifecycle statuses
 
@@ -297,9 +332,13 @@ Org Owners and Org Admins can email codes to one member with **Email code**, or 
 
 See [Member QR codes](/guides/member-qr-codes) for showing and emailing codes, following up past sends, and wallet cards.
 
+If pass messages are switched on for your church, Org Owners and Org Admins also see **Message passes** in the **⋯** menu next to **Filters**. It sends a short notice to the passes members have saved in their phone's wallet. See [Pass messages](/guides/wallet-pass#pass-messages).
+
 ## Select members
 
 To work with several members at once, select them in the list. On tablets and computers, tick the box on each row, or tick the box in the header row to select every member on the page. On a phone, tap **Select** first to show the checkboxes, and **Done** when you finish.
+
+Your selection stays as you move between pages, and a line above the list tells you how many of the people you selected are on other pages. Searching, changing a filter or switching branch clears it.
 
 The selection bar shows how many members you have selected and offers:
 
@@ -315,7 +354,7 @@ Open the **⋯** menu next to **Filters** and choose **Export CSV**. The file in
 
 The file has the columns **First Name**, **Last Name**, **Email**, **Mobile**, **Date of Birth**, **Gender**, **Nationality**, **Address**, **Post Code**, **Status**, **Created At** and **Tags**, followed by a column for each member custom field. Custom fields that have since been removed still appear, marked "(removed)".
 
-On most phones and tablets, the share sheet opens so you can save the file or send it on. Otherwise, the file downloads.
+On a computer, the file downloads. On a phone or tablet, **Your file is ready** opens first. Tap **Save file**, then save the file or send it on.
 
 For Org Owners, Org Admins and Branch Admins, the same **⋯** menu also has **Possible duplicates** and **Import members**. See [Importing members](/guides/importing-members).
 
@@ -337,6 +376,10 @@ For Org Owners, Org Admins and Branch Admins, the same **⋯** menu also has **P
 
 Deleting a member hides the record from your lists, but it is not removed straight away. Their past attendance records are kept.
 
+If the member has an app sign-in, deleting them also ends their [Porter](/guides/porter) access and signs them out. Someone who is also a Bethel ChMS user stays signed in to Bethel ChMS and keeps their access. To remove that, [deactivate them](/guides/user-management#deactivate-or-reactivate-a-user).
+
+Only an Org Owner or Org Admin can delete a member who has Porter access or a pending Porter invitation. Branch Admins and Care Managers see a message asking them to check with an Org Owner or Org Admin.
+
 ## Duplicate members
 
 If the same person has been added twice, an Org Owner, Org Admin or Branch Admin can merge the two records into one. The same roles can merge a visitor record into a member, when someone who is already a member registered as a visitor. Other roles don't see the banner, **Possible duplicates** or **Merge**.
@@ -351,6 +394,7 @@ See [Duplicates and merging](/guides/duplicates-and-merging) for the full steps 
 
 - [Visitors](/guides/visitors)
 - [Member QR codes](/guides/member-qr-codes)
+- [Wallet pass](/guides/wallet-pass)
 - [Care](/guides/care)
 - [Households](/guides/households)
 - [Groups](/guides/groups)
