@@ -1,6 +1,6 @@
 ---
 title: "Organisation settings"
-description: "Manage your organisation details, plan and billing status, custom fields, currency, Quick Find status, Rhema settings, wallet pass logo, ownership and deletion in Bethel ChMS."
+description: "Manage your organisation details, plan and billing status, custom fields, currency, Quick Find status, Rhema settings, wallet pass, ownership and deletion in Bethel ChMS."
 sidebarTitle: "Organisation settings"
 ---
 
@@ -34,7 +34,7 @@ The page is made up of cards. Some cards are shown to everyone who can open the 
 | **Currency** | Everyone who can open the page | Org Owner |
 | **Quick Find** | Org Owner, Org Admin | Nobody here (changes are made on each branch's page) |
 | **Rhema** | Org Owner, Org Admin, while Rhema is switched on for your church | Org Owner, Org Admin |
-| **Wallet pass logo** | Org Owner, Org Admin | Org Owner, Org Admin |
+| **Wallet pass** | Org Owner, Org Admin | Nobody here (changes are made on the [Wallet pass](/guides/wallet-pass) page) |
 | **Ownership & Danger Zone** | Org Owner | Org Owner |
 
 Branch Admins and Editors see the organisation's details, plan, billing status, custom fields and currency so they know how things are set up, but those settings belong to the organisation as a whole, so they are managed centrally.
@@ -283,38 +283,13 @@ The card has four rows:
 
 See [Rhema settings](/guides/rhema#rhema-settings) for what each setting changes.
 
-## Wallet pass logo
+## Wallet pass {#wallet-pass-logo}
 
-Members can add their check-in QR code to Apple Wallet or Google Wallet from their QR code email. See [Member QR codes](/guides/member-qr-codes#add-the-code-to-a-phone-wallet). The **Wallet pass logo** card puts your church's own logo and colour on those wallet cards, in place of the Bethel ChMS logo.
+Members can keep their check-in QR code in Apple Wallet or Google Wallet. The **Wallet pass** card says whether your logo is set and, once it is, shows how your church's pass looks now. If your church has live passes, it also shows how many passes members have saved.
 
 **Who can do this:** Org Owner, Org Admin
 
-Until you upload a logo, the card says there is no logo yet, and passes show only the Bethel ChMS logo.
-
-### Upload your logo
-
-<Steps>
-  <Step title="Choose your logo">
-    On the **Wallet pass logo** card, click **Upload logo** and choose an image. It must be a PNG, JPEG or WebP file, no bigger than 5 MB, and at least 270 pixels wide or tall. A logo on a transparent or white background works best, because Bethel ChMS trims that border away.
-  </Step>
-  <Step title="Check the preview">
-    When you see "Logo saved", the card shows a preview of a wallet card: your logo with your church's name beside it, and a member's name below, on your pass colour.
-  </Step>
-  <Step title="Adjust the pass colour (optional)">
-    Bethel ChMS picks the pass colour from your logo. To use a different colour, click the **Pass colour** swatch and choose one, then click **Save colour**. You see "Pass colour saved". Click **Cancel** to go back to the saved colour.
-  </Step>
-</Steps>
-
-Wallet cards show white text on your pass colour. If you choose a very light colour, the text turns dark so it stays easy to read.
-
-### Replace or remove your logo
-
-- To use a different logo, click **Replace logo** and choose a new image. It replaces the old one straight away.
-- To go back to the Bethel ChMS logo, click **Remove**, then **Remove** again to confirm.
-
-### Cards members have already added
-
-Your logo and colour appear on wallet cards members add from now on. A card already in a member's wallet keeps the look it had when they added it, so if you remove your logo, cards added before may still show it. To get the new look, the member adds the card again from their QR code email or **View my code** page. The new card replaces the old one, and they don't end up with two.
+There are no settings on the card itself. Click **Open Wallet pass** to add your logo, choose your colours and change everything else about the pass. See [Wallet pass](/guides/wallet-pass).
 
 ## Transfer ownership
 
@@ -352,7 +327,7 @@ Ownership transfer is immediate. To reverse it, the new owner has to transfer ow
 
 ## Delete an organisation
 
-Deleting your organisation deletes all its branches, users and records, including members, visitors, events and ministries.
+Deleting your organisation deletes all its branches, users and records, including members, visitors, events and ministries. It also cancels your Bethel ChMS subscription straight away. The rest of the current billing period isn't refunded automatically, so contact support if you want to ask about a refund.
 
 **Who can do this:** Org Owner
 
@@ -368,7 +343,7 @@ Deleting your organisation deletes all its branches, users and records, includin
   </Step>
 </Steps>
 
-Bethel ChMS then signs you out and takes you to the page for creating a new account.
+Bethel ChMS then signs you out and takes you to the sign-in page. If your subscription can't be cancelled at that moment, nothing is deleted and a message asks you to try again.
 
 <Warning>
 Deleted organisation data can be recovered within 30 days. Contact support at hello@bethelware.app as soon as possible if you deleted your organisation by mistake.

@@ -113,17 +113,18 @@ Below that are the filters for the report you are building. Each report has its 
 
 | Report type | Filters |
 | --- | --- |
-| **Member Directory** | **Date Range**, **Lifecycle Status**, **Gender**, **Nationality**, **Branch**, **Age Group**, **Tags**, plus member custom fields |
+| **Member Directory** | **Date Range**, **Lifecycle Status**, **Gender**, **Nationality**, **Branch**, **Age Group**, **Tags**, **Attended between**, **Event attended**, **Times attended**, **Attended in a row**, plus member custom fields |
 | **Attendance Summary** | **Date Range**, **Attendee**, **Lifecycle Status**, **Gender**, **Event**, **Branch**, **Age Group** |
 | **Visitor Follow-up List** | **Date Range**, **Gender**, **Nationality**, **Branch**, **Tags**, **Care status**, **Visit count**, **Include visitors who became members**, plus visitor custom fields |
 | **Event Performance** | **Date Range**, **Attendee**, **Lifecycle Status**, **Gender**, **Event**, **Branch**, **Age Group** |
 | **Attendance Frequency** | **Date Range**, **Lifecycle Status**, **Gender**, **Event**, **Branch**, **Member Name**, **Event Scope**, **Age Group**, **Attended**, **Absent**, **Absent in a row** |
 | **Growth Analysis** | **Date Range**, **Branch** |
-| **Ministry Roster** | **Ministry**, **Branch** |
+| **Ministry Roster** | **Ministry**, **Branch**, **Lifecycle Status** |
 
 A few things to know about the filters:
 
-- **Date Range** has **From** and **To** date fields.
+- **Date Range** offers ready-made periods, such as **This week**, **Last month**, **This quarter** and **Last 30 days**, with their dates underneath. They move with time, so **Last month** always means the month before. When you save a template with one of these periods, you choose whether its dates keep moving. See [Save a report as a template](#save-a-report-as-a-template). For fixed dates, choose **Custom range** and fill in **From** and **To**.
+- In **Member Directory**, **Date Range** is the day the member was added, not when they attended. To filter by attendance, see [Find members by attendance](#find-members-by-attendance).
 - **Attendee** (Attendance Summary and Event Performance) lets you include **Member** rows, **Visitor** rows or both. A **Lifecycle Status** or **Age Group** filter shows members only, because visitors don't have either.
 - **Tags**: when you pick two or more tags, choose **Match any** to include people with at least one of the tags, or **Match all** to include only people with every tag. See [Tags](/guides/tags).
 - **Nationality** includes a **Not set** option, for people with no nationality recorded.
@@ -143,11 +144,33 @@ Your branch is your church or campus. If you are an Org Owner or Org Admin, you 
 
 Branch Admins don't see a **Branch** filter. Bethel ChMS keeps their reports to their own branch, because each branch owns its data.
 
-The **Event** and **Ministry** filters list one branch's events and ministries at a time. If you are an Org Owner or Org Admin, choose a **Branch** first. Until you do, these filters read "Select a branch first to filter by event." or "Select a branch first to filter by ministry."
+The **Event**, **Event attended** and **Ministry** filters list one branch's events and ministries at a time. If you are an Org Owner or Org Admin, choose a **Branch** first. Until you do, these filters read "Select a branch first to filter by event." or "Select a branch first to filter by ministry."
+
+#### Find members by attendance
+
+In **Member Directory**, four filters narrow the list by the services each member attended. Use them on their own or together, and with any other filter. For example, choose your Sunday service in **Event attended**, put the first and last day of November in **Attended between** and set **Times attended** to a **Min** of 3, to list everyone who came at least three times that month.
+
+| Filter | What it does |
+| --- | --- |
+| **Attended between** | Counts only services held from the **From** date to the **To** date. Leave it empty to count all time. These dates are fixed, so change them when you reuse a saved template. |
+| **Event attended** | Counts only services of the event you choose. |
+| **Times attended** | The number of services the member attended, as a **Min**, a **Max** or both. |
+| **Attended in a row** | The member's longest run of services of that event, one after another, as a **Min**, a **Max** or both. Choose an **Event attended** first. Without one, the preview reads "Pick an event to count attendance in a row." |
+
+How attendance is counted:
+
+- Each service counts once for each member, on the date the service was held.
+- If you set only dates, only an event, or both, you see members who attended at least once.
+- A **Max** with no **Min** includes members who never attended. For example, set **Times attended** to a **Max** of 0 to find members who came to none of the services you are counting.
+- **Attended in a row** finds the longest run within your dates, which may not be their most recent one. Missing a service ends a run. A cancelled service doesn't end a run or add to it.
+- Check-ins from when a member was still a visitor count too.
+- Branch Admins' reports count services in their own branch only. For Org Owners and Org Admins, services at every branch count, even when you filter by **Branch**, unless you choose an event.
+
+To find members who have been missing services, use **Attendance Frequency** instead.
 
 ### Group rows
 
-Click **Group by** and choose how to group the rows, or **No grouping**. The options depend on the report. For example, Member Directory offers **By Status**, **By Nationality**, **By Branch** and **By Age Group**.
+Click **Group by** and choose how to group the rows, or **No grouping**. The options depend on the report. For example, Member Directory offers **By Status**, **By Nationality**, **By Branch** and **By Age Group**. Attendance Summary offers **By Week** and **By Month**, which follow the event date, with the newest first. Weeks run from Monday to Sunday.
 
 In a grouped preview, each group appears as a heading with its row count. Groups start collapsed. Click a group to open it and see its rows, 50 at a time. If a group has more rows, click the **Show more** button at the bottom of the group (for example, **Show 50 more**) to load the next set. For reports with number columns, the group heading also shows totals and averages, and Attendance Frequency shows each group's average attendance rate.
 
@@ -162,7 +185,7 @@ Under the three buttons:
 
 The preview shows 50 rows per page. On a tablet or computer, you can click a column heading to sort by that column. On a phone, each row shows only the first few columns, but every selected column is included in the PDF and CSV.
 
-In **Member Directory** and **Attendance Summary**, click a row to open that member's details in a side panel, where you can check or edit them without leaving the report. This works when the rows are not grouped. Visitor rows in Attendance Summary don't open a panel.
+In **Member Directory**, **Attendance Summary** and **Attendance Frequency**, click a row to open that member in a side panel without leaving the report. Check or edit their record on the **Details** tab, or see which services they came to on the **Attendance** tab. See [The member panel](/guides/managing-members#the-member-panel). This works when the rows are not grouped. Visitor rows in Attendance Summary don't open a panel. If a member has since been deleted, or belongs to a branch you can't see, the panel reads "Member not found".
 
 If nothing matches, the preview reads "No data matches your filters." Try widening your date range or removing some filters.
 
@@ -183,7 +206,7 @@ A message such as "member_directory-2026-10-17.csv is ready." then appears for a
 - **Share** opens your device's share options. This button only appears on devices that can share files.
 
 <Note>
-The export bar is hidden while you have Member Directory rows selected. Clear your selection to export. See [Update or merge members from the Member Directory](#update-or-merge-members-from-the-member-directory).
+The export bar is hidden while you have rows selected. Clear your selection to export. See [Change several people at once](#change-several-people-at-once).
 </Note>
 
 ## Visitor care columns
@@ -226,19 +249,40 @@ While the filter is on, a chip reads "Include visitors who became members: Yes".
 
 Saved templates made before this filter existed run as before, with the filter off.
 
-## Update or merge members from the Member Directory
+## Change several people at once
 
 **Who can do this:** Org Owner, Org Admin, Branch Admin
 
-In **Member Directory**, each row has a checkbox, whether or not the rows are grouped. On a phone, tap **Select** above the rows first to show the checkboxes. When you select rows, a bar appears with the number selected and two actions.
+In four reports you can select rows and change those people's records together:
+
+| Report | What you can do |
+| --- | --- |
+| **Member Directory** | **Update field…** and **Merge** |
+| **Attendance Summary** | **Update field…** |
+| **Attendance Frequency** | **Update field…** |
+| **Visitor Follow-up List** | **Tags…** |
+
+### Select rows
+
+Tick the checkbox on each row you want, whether or not the rows are grouped. On a phone, tap **Select** above the rows first to show the checkboxes. A bar then appears with the number selected and the actions for that report.
+
+- On a tablet or computer, tick the box in the header row to select every row shown.
+- You can select up to 100 people at a time.
+- Your selection stays as you move between pages or change the sort order. Changing the filters, search or grouping clears it. To clear it yourself, click the cross on the bar. On a phone, **Done** clears it too.
+- In **Attendance Summary**, each row is one check-in, so the same member can appear more than once. The bar counts both, for example "4 members (7 check-ins)", and each member is updated once.
+
+Some rows have no checkbox:
+
+- In **Attendance Summary**, visitors and deleted members. For Branch Admins, members of another branch too.
+- In **Visitor Follow-up List**, visitors who have become members.
 
 ### Update a field on several members
 
-Use **Update field…** to set one detail on many members at once, for example to set the nationality for a group of members who were imported without one.
+In **Member Directory**, **Attendance Summary** and **Attendance Frequency**, use **Update field…** to set one detail on many members at once, for example to set the nationality for a group of members who were imported without one.
 
 <Steps>
   <Step title="Select the members">
-    Tick the members you want to change. You can update up to 100 members at a time.
+    Tick the members you want to change.
   </Step>
   <Step title="Open Update field">
     Click **Update field…**.
@@ -256,9 +300,30 @@ Use **Update field…** to set one detail on many members at once, for example t
 
 Only the field you chose is changed. Everything else on each member's record stays as it was. If you set an age group, members who have a date of birth keep the age group worked out from it and are skipped. See [Age groups](/guides/age-groups).
 
+### Add or remove tags on several visitors
+
+In **Visitor Follow-up List**, use **Tags…** to add [tags](/guides/tags) to several visitors at once, or remove them.
+
+<Steps>
+  <Step title="Select the visitors">
+    Tick the visitors you want to change.
+  </Step>
+  <Step title="Open Tags">
+    Click **Tags…**, then choose **Add tags** or **Remove tags**.
+  </Step>
+  <Step title="Choose the tags">
+    Tick one or more tags. The list shows the tags that apply to visitors.
+  </Step>
+  <Step title="Save the change">
+    Click **Add tags** or **Remove tags** at the bottom.
+  </Step>
+</Steps>
+
+The visitors' other tags stay as they are. A message tells you how many visitors were changed, and how many were skipped because they can no longer be changed, for example because someone has just deleted them.
+
 ### Merge two members
 
-If two rows are the same person, select exactly two members from the same branch and click **Merge**. Both must be on the page you are viewing. If your selection can't be merged, Bethel ChMS tells you why, for example "Select exactly 2 members to merge" or "Members must be in the same branch". See [Duplicates and merging](/guides/duplicates-and-merging) for how merging works.
+If two rows in **Member Directory** are the same person, select exactly two members from the same branch and click **Merge**. Both must be on the page you are viewing. If your selection can't be merged, Bethel ChMS tells you why, for example "Select exactly 2 members to merge" or "Members must be in the same branch". See [Duplicates and merging](/guides/duplicates-and-merging) for how merging works.
 
 ## Save a report as a template
 
@@ -268,7 +333,8 @@ Save a report you'll want to run again, so you don't have to set it up each time
 2. On a tablet or computer, click **Save as template** in the top bar. On a phone, tap **⋯**, then **Save as template**.
 3. In **Save Template**, enter a **Name** (up to 100 characters).
 4. Add a **Description (optional)** (up to 500 characters).
-5. Click **Save**.
+5. If your **Date Range** is a ready-made period, such as **Last month**, choose an option under **Dates**. **Move with time** updates the dates each time you open the template. **Keep these dates** always shows the same period.
+6. Click **Save**.
 
 A message confirms the template was saved, and it appears under **My Templates**.
 

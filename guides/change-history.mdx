@@ -32,7 +32,7 @@ Visitor records don't have change history.
 1. Open the record you want to check, for example a member from the **Members** list.
 2. Click the **Change History** tab.
 
-The timeline lists the newest changes first.
+The timeline lists the newest changes first, 50 at a time. Click **Load more** at the bottom to see older ones. If you see "Couldn't load the change history.", click **Retry**.
 
 <Frame>
   <img src="/images/guides/change-history-member.png" alt="A member's Change History tab in Bethel ChMS showing a timeline with an Updated entry that lists the changed Status and Mobile number, followed by the original Created entry and two earlier Updated entries" />
@@ -54,6 +54,8 @@ The name in the entry is the person who made the change. You may also see:
 - **System**, when Bethel ChMS made the change itself rather than a signed-in person.
 - **Unknown**, when Bethel ChMS can no longer find the person who made the change.
 
+On users and members, the timeline also lists sign-in events, such as a two-step verification reset or a changed sign-in email. See [What Change history records](/guides/account-security#what-change-history-records).
+
 For updates, each changed field is listed underneath, with the field name, the old value crossed out, an arrow, and the new value. For example, **Last name** ~~Smith~~ → Jones.
 
 If nothing has been recorded for a record yet, the tab reads "No changes recorded yet."
@@ -64,12 +66,12 @@ The timeline lists changes to the main details of each record. Behind-the-scenes
 
 | Record | Fields listed in updates |
 | --- | --- |
-| **Members** | First name, Last name, Date of birth, Gender, Email, Mobile number, Address, Post code, Status |
+| **Members** | First name, Last name, Date of birth, Gender, Email, Mobile number, Address, Post code, Status, Member since, Details to collect hidden |
 | **Ministries** | Name, Description, Status |
 | **Events** | Name, Description, Location, Start date, End date, Recurring, Recurrence pattern, Recurrence end date, Group |
 | **Households** | Name |
 | **Groups** | Name, Description, Active |
-| **Locations** | Name, Address, Post code, Capacity, Primary location |
+| **Locations** | Name, Address, Post code, Capacity, Primary location, Latitude, Longitude |
 | **Users** | Name, Role, Scope, Branch |
 
 Changes to other details, such as a member's nationality, tags or custom fields, aren't listed. If an update changed only details like these, its entry shows who made the change and when, with no fields underneath.

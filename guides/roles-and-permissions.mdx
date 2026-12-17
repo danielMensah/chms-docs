@@ -112,7 +112,7 @@ Everyone except Treasurers and Care Managers sees **Dashboard** at the top of th
 
 | Role | People | Church life | Giving & outreach | Organisation |
 | --- | --- | --- | --- | --- |
-| **Org Owner**, **Org Admin** | Members, Households, Groups, Visitors, Care | Events, Attendance, Ministries, Activity Log, Locations | Gifting & Donations, Update Campaigns | Organisation dashboard, Branches, Users, Reports, Automation, Import, Age Groups, Tags, Settings |
+| **Org Owner**, **Org Admin** | Members, Households, Groups, Visitors, Care | Events, Attendance, Ministries, Activity Log, Locations | Gifting & Donations, Update Campaigns | Organisation dashboard, Branches, Users, Reports, Automation, Import, Age Groups, Tags, Settings, Wallet pass |
 | **Branch Admin** | Members, Households, Groups, Visitors, Care | Events, Attendance, Ministries, Activity Log, Locations | None | Branch settings, Users, Reports, Import, Tags, Organisation Settings |
 | **Editor** | Members, Households, Groups, Visitors, Care | Events, Attendance, Ministries, Activity Log, Locations | None | Organisation Settings |
 | **Treasurer** | None | None | Gifting & Donations | None |
@@ -136,7 +136,8 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Porter access | Give, change and remove Porter access when Porter is switched on |
     | Two-step verification and devices | Reset another user's two-step verification, or sign them out of all devices. Not on your own row or the Org Owner's |
     | Member QR codes | Show any member's code, email codes to one member or many, and see past sends |
-    | Wallet pass logo | Upload, replace or remove the church logo and colour on wallet passes |
+    | Wallet pass | Change the church's pass on the **Wallet pass** page, and each branch's own pass links where your church has live passes |
+    | Pass messages | Send and see past messages, when pass messages are switched on |
     | Add several people at once to a household or ministry | Through branch selector |
     | Rhema | Ask questions and change Rhema settings, when Rhema is switched on |
     | Manage members | Full access through branch selector |
@@ -163,7 +164,8 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Porter access | Give, change and remove Porter access when Porter is switched on |
     | Two-step verification and devices | Reset another user's two-step verification, or sign them out of all devices. Not on your own row or the Org Owner's |
     | Member QR codes | Show any member's code, email codes to one member or many, and see past sends |
-    | Wallet pass logo | Upload, replace or remove the church logo and colour on wallet passes |
+    | Wallet pass | Change the church's pass on the **Wallet pass** page, and each branch's own pass links where your church has live passes |
+    | Pass messages | Send and see past messages, when pass messages are switched on |
     | Add several people at once to a household or ministry | Through branch selector |
     | Rhema | Ask questions and change Rhema settings, when Rhema is switched on |
     | Manage members | Full access through branch selector |
@@ -190,7 +192,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Porter access | No access. Can see who has Porter on the **Users** page |
     | Two-step verification and devices | Own account only. Cannot reset anyone else's two-step verification or sign them out |
     | Member QR codes | Show the code of any member in own branch. Cannot email codes |
-    | Wallet pass logo | No access |
+    | Wallet pass | No access. Can see own branch's pass links where your church has live passes |
     | Add several people at once to a household or ministry | Own branch |
     | Rhema | No access |
     | Manage members | Full access in own branch |
@@ -215,7 +217,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Porter access | No access |
     | Two-step verification and devices | Own account only. Cannot reset anyone else's two-step verification or sign them out |
     | Member QR codes | Show the code of any member in own branch. Cannot email codes |
-    | Wallet pass logo | No access |
+    | Wallet pass | No access |
     | Add several people at once to a household or ministry | Own branch |
     | Rhema | No access |
     | Manage members | Create and edit in own branch, no delete |
@@ -239,7 +241,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Porter access | No access |
     | Two-step verification and devices | Own account only |
     | Member QR codes | No access |
-    | Wallet pass logo | No access |
+    | Wallet pass | No access |
     | Add several people at once to a household or ministry | No access |
     | Rhema | No access |
     | Manage members | No access |
@@ -264,7 +266,7 @@ When Rhema is switched on for your church, Org Owners and Org Admins also see **
     | Porter access | No access |
     | Two-step verification and devices | Own account only |
     | Member QR codes | Show the code of any member in own branch. Cannot email codes |
-    | Wallet pass logo | No access |
+    | Wallet pass | No access |
     | Add several people at once to a household or ministry | No access |
     | Rhema | No access |
     | Manage members | View, edit and delete in own branch; cannot add members |
@@ -344,7 +346,9 @@ To send an invitation, see [User management](/guides/user-management).
 
 ## How role changes take effect
 
-When you change someone's role or branch, the change is saved straight away. If the person has Bethel ChMS open at the time, ask them to sign out and sign back in, so their menu and pages match their new role.
+When you change someone's role or branch, the change is saved straight away and they're signed out on every device. Let them know, so they can sign in again and carry on. Their menu and pages then match their new role. Changing only their name doesn't sign them out.
+
+If Bethel ChMS says the change was saved but it couldn't sign them out, an Org Owner or Org Admin can finish with [Sign out all devices](/guides/account-security#sign-someone-out-of-all-devices).
 
 <Note>
 If your church's subscription is suspended, everyone in the organisation, whatever their role, sees a billing page instead of the usual app, and Porter shows a paused screen. See [Billing and subscription](/guides/billing-and-subscription).
@@ -373,7 +377,7 @@ The new owner must already be an **Org Admin**. If you don't have one yet, [edit
   </Step>
 </Steps>
 
-When the transfer succeeds, you see "Ownership transferred successfully". You become an **Org Admin** and the person you chose becomes the **Org Owner**. If your password is wrong, you see "Incorrect password" and nothing changes.
+When the transfer succeeds, you see "Ownership transferred successfully". You become an **Org Admin** and the person you chose becomes the **Org Owner**. The new owner is signed out on every device and has owner access when they sign in again. You're signed out on your other devices, but not the one you're using. If your password is wrong, you see "Incorrect password" and nothing changes.
 
 <Warning>
 Ownership transfer is immediate and cannot be undone by you. The new owner would need to transfer it back. Make sure you're selecting the right person.

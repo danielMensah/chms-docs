@@ -140,7 +140,7 @@ Select only the fields you need members to check. Shorter forms are quicker to c
 | Setting | What it does |
 | --- | --- |
 | **Open date** | The first day members can respond. Before then, the links and QR code don't open the form, and you can't send emails or reminders. Optional. |
-| **Close date** | The last day members can respond. Links keep working until the end of that day. Optional. It must be on or after the open date. Leave it blank for a campaign that stays open until you stop it. |
+| **Close date** | The last day members can respond. The public link and QR code keep working until the end of that day. Personal links may stop sooner, see [How long personal links last](#how-long-personal-links-last). Optional. It must be on or after the open date. Leave it blank for a campaign that stays open until you stop it. |
 | **Require review before applying** | On by default. See [Review mode](#review-mode). |
 | **Nudge non-responders** | Off by default. When on, Bethel ChMS emails reminders to members who have not responded. See [Send reminders](#send-reminders). |
 
@@ -279,15 +279,21 @@ The QR code and the public link open the same page. Anyone who uses them must fi
   </Step>
 </Steps>
 
-The page shows progress while the emails go out. Each member gets their own link.
+Emails go out a few every second, and the page shows how far it has got, for example **Sending 40 of 600…**. Keep the page open until it finishes. If you close it or lose your connection, sending pauses. Click **Send personalised emails** again to carry on with the members who haven't been emailed yet. Each member gets their own link.
 
-You can also send from the campaign page. While no emails have gone out, a banner at the top of an open campaign has its own **Send personalised emails** button.
+You can also send from the campaign page. While any member with an email address still hasn't been emailed, a banner at the top of an open campaign says so and has its own **Send personalised emails** button.
 
 Before the campaign's **Open date**, the **Email** section and the banner say when the campaign opens instead, and you can send the emails from that date.
 
-Sending again later only reaches members who have not been emailed yet, or whose email failed. Nobody gets the first email twice. If some emails fail, the **Email** section says how many. Click **Retry** to try them again, or **Export the list** to download the failed addresses as a CSV file.
+Sending again later only reaches members who have not been emailed yet, or whose email failed. Nobody gets the first email twice. If some emails fail, the **Email** section says how many. Click **Retry** to try them again, or **Export the list** to download the failed addresses as a CSV file. If a message says some people weren't emailed because "an email with different details went to them in the last 24 hours", try again the next day.
 
 Members without an email address can still respond through the QR code or the public link, using their mobile number to confirm who they are.
+
+### How long personal links last
+
+A personal link works for 30 days after you launch the campaign, or until the campaign closes if that is sooner. Every email you send the member, including a reminder, gives their link another 30 days. The link itself stays the same, so earlier emails work again too.
+
+If a member says their link has stopped working and the campaign is still open, [send them a reminder](#send-reminders) or give them the public link. The public link and QR code work for as long as the campaign is open.
 
 ### Use the QR code
 
@@ -331,9 +337,9 @@ If the campaign has conditions, follow-up questions appear directly under the tr
 
 After saving, the member sees a thank-you message with a **What you updated** list. When review applies, it adds that a staff member will review and confirm the changes shortly. If nothing changed, the page thanks them for checking. On the public link, a **Done** button clears the page so the next person can use the same phone or tablet.
 
-Each member can respond once per campaign, through either their personal link or the public link. If they submit again, their first set of changes is kept. If a member saves without changing anything, it does not count as a response, so they can come back later.
+Each member can respond once per campaign, through either their personal link or the public link. Once they have responded, their personal link shows only the thank-you message, not the form or their details, so nobody else who opens the email later can see them. If a member saves without changing anything, it does not count as a response, so they can come back later.
 
-When a link has expired, or the campaign has been stopped, closed or deleted, the member sees a message that the link is no longer active and is asked to contact the church office.
+When a [personal link has expired](#how-long-personal-links-last), or the campaign has been stopped, closed or deleted, the member sees a message that the link is no longer active and is asked to contact the church office.
 
 <Info>
 For privacy, every unsuccessful attempt on the public link shows the same message, asking the person to check their details or contact the church office. The page never reveals whether the name, email address or mobile number was the problem, whether the person is part of this campaign, or whether they have already responded. After too many attempts from the same device or network in a few minutes, successful or not, further attempts show the same message for a short while.
@@ -387,7 +393,7 @@ Each recipient's response status works like this:
 
 ### Send reminders
 
-**Manual reminders.** On the **Overview** tab, under the no-response tiles, or on the **Recipients** tab, click **Remind non-responders**. The button shows how many people will get a reminder. The confirmation shows the subject line. Click the send button, for example **Send 12 reminders**, to email each recipient who has not responded and has an email address. Members without an email address are skipped, and the result shows how many reminders were sent, skipped or failed. You can send manual reminders as often as you need. Before the campaign's **Open date**, **Remind non-responders** is greyed out and says when it becomes available.
+**Manual reminders.** On the **Overview** tab, under the no-response tiles, or on the **Recipients** tab, click **Remind non-responders**. The button shows how many people will get a reminder. The confirmation shows the subject line. Click the send button, for example **Send 12 reminders**, to email each recipient who has not responded and has an email address. The sheet shows progress while the reminders go out. Keep it open until it finishes. If it stops part way and you send again, everyone who still hasn't responded is emailed, including people who have just had a reminder. Members without an email address are skipped, and the result shows how many reminders were sent, skipped or failed. You can send manual reminders as often as you need. Before the campaign's **Open date**, **Remind non-responders** is greyed out and says when it becomes available.
 
 To remind only some people, select their rows on the **Recipients** tab, click **Remind**, then **Send reminders**. Anyone in your selection who has already responded is skipped.
 
@@ -413,6 +419,8 @@ The **Review** page shows one card per member. The card shows the member's name 
 - Tick changes or whole cards, then use **Approve** or **Reject** in the bar that appears to handle many at once. **Select all** ticks everything in the queue.
 
 Approving writes the new value to the member's record straight away.
+
+There is one exception. If the member has an app sign-in, for example for [Porter](/guides/porter), a new email address is never applied from a campaign, because it's the email they sign in with. You see **1 email change was not applied**. An Org Owner or Org Admin can [change it on the member's page](/guides/managing-members#change-a-members-sign-in-email), then reject the change in the queue.
 
 Rejecting keeps the member's record as it is and discards the submitted value. Every rejection asks you to confirm. You can add an optional reason: choose **Couldn't confirm**, **Looks like a typo** or **Not this member**, type a note, or both. Together they can be up to 500 characters, and a counter under the note shows how many you've used. The reason is saved with the review history and appears in the submissions export. The member is not told that a change was rejected.
 

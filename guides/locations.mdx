@@ -22,7 +22,7 @@ Branch Admins and Editors see the locations for their own branch. Org Owners and
 
 The list shows how many locations the branch has, for example "3 locations". Use the sort menu to order them by **Name**, **Capacity**, **Is Primary** or **Created At**.
 
-A banner above the list names your branch's primary location and reminds you that it can't be deleted until you set another location as primary.
+A banner above the list names your branch's primary location and reminds you that it can't be deleted until you set another location as primary. If your church has live wallet passes, the banner also says whether the location's map position is set.
 
 Each row shows:
 
@@ -114,6 +114,8 @@ The **Happening here** card shows the next two occurrences held at the location,
 
 Org Owners, Org Admins and Branch Admins also see a **Delete location** card. If the location can't be deleted yet, the card explains why, for example because it is the primary location or is linked to future events. See [Delete a location](#delete-a-location).
 
+If your church has live wallet passes, the tab also has a **Map position** section. See [Set a location's map position](#set-a-locations-map-position).
+
 ### Events tab
 
 The **Events** tab lists the events held at the location, in two sections:
@@ -127,7 +129,31 @@ Tap an upcoming occurrence to open its event. Tap one that is live or in the pas
 
 ### Change History tab
 
-The **Change History** tab shows who changed the location and when. It records changes to the name, address, post code, capacity and primary location. See [Change history](/guides/change-history).
+The **Change History** tab shows who changed the location and when. It records changes to the name, address, post code, capacity, primary location and map position (as latitude and longitude). See [Change history](/guides/change-history).
+
+## Set a location's map position
+
+**Who can do this:** Org Owner, Org Admin, Branch Admin, Editor
+
+A **map position** is the exact point on the map where a location is. Wallet passes use the map position of each branch's primary location to offer a member their pass when they are near church. See [Remind members when they are near](/guides/wallet-pass#remind-members-when-they-are-near).
+
+<Note>
+**Map position** is part of live wallet passes. If you don't see it, live passes aren't available for your church yet.
+</Note>
+
+<Steps>
+  <Step title="Open the location">
+    On the **Locations** page, tap the location. On the **Details** tab, find **Map position** and click **Set map position**, or **Change** if it already has one.
+  </Step>
+  <Step title="Set the position">
+    Stand at the building and click **Use my current location**. If your browser asks, allow it to use your location. Bethel ChMS fills in the **Latitude** and **Longitude**. You can also type the two numbers yourself.
+  </Step>
+  <Step title="Save">
+    Click **Save**.
+  </Step>
+</Steps>
+
+To remove the position, click **Change**, empty both boxes and click **Save**. If your church uses Porter, you can move the position but not remove it, because [Porter check-in](#porter-check-in-areas) uses it too.
 
 ## Delete a location
 
@@ -159,7 +185,9 @@ When the deletion goes through, Bethel ChMS confirms that the location has been 
 
 If your church uses [Porter](/guides/porter), your service team checks in for each service by scanning the event's QR code, and Porter confirms they are on site. Each location needs a **check-in area**, a point on the map with a radius around it, before workers can check in there.
 
-You don't set check-in areas on the **Locations** page. A Porter admin sets them in Porter, under **Setup**, usually while standing at the venue. Porter lists every location in your organisation under its branch, so a location you add here appears in Porter **Setup** straight away. See [Porter check-in](/guides/porter-check-in).
+A Porter admin sets check-in areas in Porter, under **Setup**, usually while standing at the venue. Porter lists every location in your organisation under its branch, so a location you add here appears in Porter **Setup** straight away. See [Porter check-in](/guides/porter-check-in).
+
+If you see [**Map position**](#set-a-locations-map-position) on the location page, it is the same point as the centre of the check-in area. Moving one moves the other. The radius is still set in Porter.
 
 <Note>
 When you use **Change Location** on an occurrence, Porter checks workers against the new location's check-in area. Make sure that location has one set before the day.
